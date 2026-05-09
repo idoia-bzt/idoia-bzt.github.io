@@ -1,0 +1,332 @@
+[
+  {
+    "slug": "zizi",
+    "title": "Zizi",
+    "subtitle": "3D printing lamp design",
+    "category": "Product Design",
+    "year": "2025",
+    "cover": "assets/images/zizi/cover.png",
+    "shortDescription": "A multipositional table lamp inspired by Pop Art, designed from four quarter-circle geometric blocks.",
+    "description": "Zizi is a multipositional table lamp inspired by the Pop Art movement. The object is composed of four quarter-circle geometric blocks, giving it a graphic and sculptural presence. It responds to the idea of a lamp as both a functional object and an interactive piece: the light source can rotate to direct the beam, while the neck articulation allows the silhouette to change into different positions. The design uses vivid colors, PETG components and an exposed cable to reinforce its playful identity. The result is a compact, adaptable lamp that invites interaction and becomes a focal point in the space.",
+    "featured": true,
+    "gallery": [
+      "assets/images/zizi/01.png",
+      "assets/images/zizi/02.png",
+      "assets/images/zizi/03.png",
+      "assets/images/zizi/04.png",
+      "assets/images/zizi/05.png",
+      "assets/images/zizi/06.png",
+      "assets/images/zizi/07.png"
+    ],
+    "galleryRows": [
+      ["assets/images/zizi/01.png"],
+      ["assets/images/zizi/02.png"],
+      ["assets/images/zizi/03.png"],
+      ["assets/images/zizi/04.png"],
+      ["assets/images/zizi/05.png"],
+      ["assets/images/zizi/06.png"],
+      ["assets/images/zizi/07.png"]
+    ]
+  },
+  {
+    "slug": "dessau",
+    "title": "Dessau",
+    "subtitle": "Modular sofa proposal for Punt Mobles",
+    "category": "Product Design",
+    "year": "2026",
+    "cover": "assets/images/dessau/cover.png",
+    "shortDescription": "A modular sofa for home and contract spaces, adaptable to indoor and outdoor environments.",
+    "description": "Dessau explores a modular sofa system for Punt Mobles, designed for domestic and contract spaces. The project responds to the need for a rational, adaptable and timeless seating proposal that can work in both indoor and outdoor contexts. Its design language takes inspiration from Bauhaus geometry, the structural clarity of the Farnsworth House, the lightness of tubular metal furniture and the architectural gesture of the Bauhaus Archive. The system studies different module sizes, displaced configurations, bases, upholstery options and finishes. The result is a sober modular sofa with two visual families: an indoor version with a warmer wooden base and an outdoor version supported by a visible curved aluminium structure.",
+    "featured": true,
+    "gallery": [
+      "assets/images/dessau/01.png",
+      "assets/images/dessau/02.png",
+      "assets/images/dessau/03.png",
+      "assets/images/dessau/04.png",
+      "assets/images/dessau/05.png",
+      "assets/images/dessau/06.png",
+      "assets/images/dessau/07.png",
+      "assets/images/dessau/08.png",
+      "assets/images/dessau/09.png",
+      "assets/images/dessau/10.png"
+    ],
+    "galleryRows": [
+      ["assets/images/dessau/01.png"],
+      ["assets/images/dessau/02.png"],
+      ["assets/images/dessau/03.png"],
+      ["assets/images/dessau/04.png"],
+      ["assets/images/dessau/05.png"],
+      ["assets/images/dessau/06.png"],
+      ["assets/images/dessau/07.png"],
+      ["assets/images/dessau/08.png"],
+      ["assets/images/dessau/09.png"],
+      ["assets/images/dessau/10.png"]
+    ],
+    "imageSections": [
+      {
+        "label": "INDOOR",
+        "images": [
+          "assets/images/dessau/indoor-01.png",
+          "assets/images/dessau/indoor-02.png",
+          "assets/images/dessau/indoor-03.png",
+          "assets/images/dessau/indoor-04.png"
+        ],
+        "rows": [
+          ["assets/images/dessau/indoor-01.png"],
+          ["assets/images/dessau/indoor-02.png"],
+          ["assets/images/dessau/indoor-03.png"],
+          ["assets/images/dessau/indoor-04.png"]
+        ]
+      },
+      {
+        "label": "OUTDOOR",
+        "images": [
+          "assets/images/dessau/outdoor-01.png",
+          "assets/images/dessau/outdoor-02.png",
+          "assets/images/dessau/outdoor-03.png",
+          "assets/images/dessau/outdoor-04.png",
+          "assets/images/dessau/outdoor-05.png",
+          "assets/images/dessau/outdoor-06.png"
+        ],
+        "rows": [
+          ["assets/images/dessau/outdoor-01.png"],
+          ["assets/images/dessau/outdoor-02.png"],
+          ["assets/images/dessau/outdoor-03.png"],
+          ["assets/images/dessau/outdoor-04.png"],
+          ["assets/images/dessau/outdoor-05.png"],
+          ["assets/images/dessau/outdoor-06.png"]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dilin",
+    "title": "Dilin",
+    "subtitle": "Rocking chair for Viccarbe",
+    "category": "Product Design",
+    "year": "2026",
+    "cover": "assets/images/dilin/cover.png",
+    "shortDescription": "A contemporary rocking seat that introduces subtle movement into contract spaces.",
+    "description": "Dilin is a contemporary rocking seat proposal for Viccarbe. The project responds to static contract environments such as offices, airports and hotel terraces, where furniture often remains rigid and immobile. It introduces a soft, controlled rocking movement that brings dynamism to the space without becoming invasive. The design is defined by a continuous tubular gesture that reads as a single line around the object, while the curved seat creates a more welcoming relationship with the body. The result is an expressive accessory with a light structure, matte finishes and a focused color palette, designed to become an inviting point of interaction in shared spaces.",
+    "featured": true,
+    "gallery": [
+      "assets/images/dilin/01.png",
+      "assets/images/dilin/02.png",
+      "assets/images/dilin/03.png",
+      "assets/images/dilin/04.png",
+      "assets/images/dilin/05.png",
+      "assets/images/dilin/06.png",
+      "assets/images/dilin/07.png"
+    ],
+    "galleryRows": [
+      ["assets/images/dilin/01.png"],
+      ["assets/images/dilin/02.png"],
+      ["assets/images/dilin/03.png"],
+      ["assets/images/dilin/04.png", "assets/images/dilin/05.png"],
+      ["assets/images/dilin/06.png", "assets/images/dilin/07.png"]
+    ],
+    "video": {
+      "src": "assets/videos/dilin/06.mp4",
+      "type": "video/mp4"
+    }
+  },
+  {
+    "slug": "tiles",
+    "title": "Tiles",
+    "subtitle": "Tile design for Harmony",
+    "category": "Product Design",
+    "year": "2025",
+    "cover": "assets/images/tiles/cover.png",
+    "shortDescription": "Ceramic tile proposals built around authorial design, conscious innovation and color as identity.",
+    "description": "Tile design for Harmony inspire. From the idea of touch, trace and material memory. The project starts from a primary gesture: a finger pressing into clay, translating the handmade mark into a contemporary ceramic language. Aztarna is based on the idea of a lasting trace, using relief and quiet rhythm to evoke something that remains on the surface. Aldap takes inspiration from the transition between slopes, creating a modular topographic rhythm that suggests movement frozen in ceramic. Together, the proposals explore color, relief, modularity and craft references to create surfaces with a clear visual identity.",
+    "featured": true,
+    "gallery": [
+      "assets/images/tiles/01.png",
+      "assets/images/tiles/02.png",
+      "assets/images/tiles/03.png",
+      "assets/images/tiles/04.png",
+      "assets/images/tiles/05.png",
+      "assets/images/tiles/06.png",
+      "assets/images/tiles/07.png",
+      "assets/images/tiles/08.png",
+      "assets/images/tiles/09.png",
+      "assets/images/tiles/10.png",
+      "assets/images/tiles/11.png"
+    ],
+    "galleryRows": [
+      ["assets/images/tiles/01.png"],
+      ["assets/images/tiles/02.png"],
+      ["assets/images/tiles/03.png"],
+      ["assets/images/tiles/04.png"],
+      ["assets/images/tiles/05.png"],
+      ["assets/images/tiles/06.png"],
+      ["assets/images/tiles/07.png"],
+      ["assets/images/tiles/08.png"],
+      ["assets/images/tiles/09.png"],
+      ["assets/images/tiles/10.png"],
+      ["assets/images/tiles/11.png"]
+    ],
+    "imageSections": [
+      {
+        "label": "ALDAP",
+        "images": [
+          "assets/images/tiles/aldap-01.png",
+          "assets/images/tiles/aldap-02.png",
+          "assets/images/tiles/aldap-03.png",
+          "assets/images/tiles/aldap-04.png",
+          "assets/images/tiles/aldap-05.png",
+          "assets/images/tiles/aldap-06.png"
+        ],
+        "rows": [
+          ["assets/images/tiles/aldap-01.png"],
+          ["assets/images/tiles/aldap-02.png"],
+          ["assets/images/tiles/aldap-03.png"],
+          ["assets/images/tiles/aldap-04.png"],
+          ["assets/images/tiles/aldap-05.png"],
+          ["assets/images/tiles/aldap-06.png"]
+        ]
+      },
+      {
+        "label": "AZTARNA",
+        "images": [
+          "assets/images/tiles/aztarna-01.png",
+          "assets/images/tiles/aztarna-02.png",
+          "assets/images/tiles/aztarna-03.png",
+          "assets/images/tiles/aztarna-04.png",
+          "assets/images/tiles/aztarna-05.png"
+        ],
+        "rows": [
+          ["assets/images/tiles/aztarna-01.png"],
+          ["assets/images/tiles/aztarna-02.png"],
+          ["assets/images/tiles/aztarna-03.png"],
+          ["assets/images/tiles/aztarna-04.png"],
+          ["assets/images/tiles/aztarna-05.png"]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sweatshirt-design",
+    "title": "Sport sweatshirt",
+    "subtitle": "Mondragon University sport sweatshirt design",
+    "category": "Graphic Design",
+    "year": "2021-2024",
+    "cover": "assets/images/sweatshirt-design/cover.png",
+    "shortDescription": "Mondragon University sport sweatshirt design",
+    "description": "Mondragon University sport sweatshirt design",
+    "featured": false,
+    "gallery": [
+      "assets/images/sweatshirt-design/01.png",
+      "assets/images/sweatshirt-design/02.png",
+      "assets/images/sweatshirt-design/03.png",
+      "assets/images/sweatshirt-design/04.png",
+      "assets/images/sweatshirt-design/05.jpg",
+      "assets/images/sweatshirt-design/06.png",
+      "assets/images/sweatshirt-design/07.png"
+    ],
+    "galleryRows": [
+      ["assets/images/sweatshirt-design/01.png", "assets/images/sweatshirt-design/02.png", "assets/images/sweatshirt-design/03.png", "assets/images/sweatshirt-design/04.png"],
+      ["assets/images/sweatshirt-design/05.jpg"],
+      ["assets/images/sweatshirt-design/06.png"],
+      ["assets/images/sweatshirt-design/07.png"]
+    ]
+  },
+  {
+    "slug": "carhartt",
+    "title": "Carhartt",
+    "subtitle": "Coffee break? Make it Carhartt",
+    "category": "Packaging",
+    "year": "2024",
+    "cover": "assets/images/carhartt/cover.png",
+    "shortDescription": "A packaging and marketing strategy based on coffee can labels for Carhartt.",
+    "description": "Packaging and marketing strategy that connects the everyday coffee break with Carhartt's utilitarian brand world. The project imagines a set of coffee cans sold in Carhartt stores, each label representing a different flavor while maintaining a coherent identity system. It responds to a retail context where packaging must be recognizable, collectible and aligned with the brand's robust visual language. The result is a compact can label system supported by poster imagery and product applications.",
+    "featured": false,
+    "gallery": [
+      "assets/images/carhartt/01.png",
+      "assets/images/carhartt/02.png",
+      "assets/images/carhartt/03.png"
+    ],
+    "galleryRows": [
+      ["assets/images/carhartt/01.png"],
+      ["assets/images/carhartt/02.png"],
+      ["assets/images/carhartt/03.png"]
+    ]
+  },
+  {
+    "slug": "auka",
+    "title": "Auka",
+    "subtitle": "Bottle and thermos set for Ibili",
+    "category": "Packaging",
+    "year": "2024",
+    "cover": "assets/images/auka/cover.png",
+    "shortDescription": "A colorful bottle and thermos set for a children's audience, commissioned by Ibili.",
+    "description": "Auka, a bottle and thermos graphic system designed for a children's audience. The project responds to the need for a friendly, imaginative and visually attractive design for daily-use products. Its illustration represents marine life through vivid fish, algae and ocean currents, combining bright colors for the living elements with softer background tones. The design encourages curiosity and creates an emotional link with the sea. The result is a cohesive bottle and thermos set with a lively underwater identity.",
+    "featured": false,
+    "gallery": [
+      "assets/images/auka/01.png",
+      "assets/images/auka/02.png"
+    ],
+    "galleryRows": [
+      ["assets/images/auka/01.png"],
+      ["assets/images/auka/02.png"]
+    ]
+  },
+  {
+    "slug": "isabel",
+    "title": "Isabel",
+    "subtitle": "Packaging design for Isabel Ensalad\u00edssima",
+    "category": "Packaging",
+    "year": "2023",
+    "cover": "assets/images/isabel/cover.png",
+    "shortDescription": "A reusable food packaging proposal developed for the 15th National Packaging Awards.",
+    "description": "Isabel presents Ixa, a reusable packaging proposal for Isabel Ensalad\u00edssima developed for the 15th National Packaging Awards. The project responds to the challenge of creating attractive, innovative food packaging with a stronger second life. It proposes a cube-shaped aluminium container with a silicone lid, minimal recycled cardboard labelling and a small wooden fork. The visual language uses abstract shapes and bright colors to give the brand a younger and fresher image. The result is a stackable 220 g container that can be closed again, reused and remembered beyond the first consumption moment.",
+    "featured": false,
+    "gallery": [
+      "assets/images/isabel/01.png",
+      "assets/images/isabel/02.png",
+      "assets/images/isabel/03.png",
+      "assets/images/isabel/04.png",
+      "assets/images/isabel/05.png",
+      "assets/images/isabel/06.png",
+      "assets/images/isabel/07.png",
+      "assets/images/isabel/08.png",
+      "assets/images/isabel/09.jpg",
+      "assets/images/isabel/10.png",
+      "assets/images/isabel/11.jpg",
+      "assets/images/isabel/12.jpg",
+      "assets/images/isabel/13.png"
+    ],
+    "galleryRows": [
+      ["assets/images/isabel/01.png"],
+      ["assets/images/isabel/02.png"],
+      ["assets/images/isabel/03.png"],
+      ["assets/images/isabel/04.png"],
+      ["assets/images/isabel/05.png"],
+      ["assets/images/isabel/06.png"],
+      ["assets/images/isabel/07.png"],
+      ["assets/images/isabel/08.png"],
+      ["assets/images/isabel/09.jpg"],
+      ["assets/images/isabel/10.png"],
+      ["assets/images/isabel/11.jpg"],
+      ["assets/images/isabel/12.jpg"],
+      ["assets/images/isabel/13.png"]
+    ]
+  },
+  {
+    "slug": "sandalum",
+    "title": "Sandalum",
+    "subtitle": "Sandalwood oil packaging design",
+    "category": "Packaging",
+    "year": "2023",
+    "cover": "assets/images/sandalum/cover.png",
+    "shortDescription": "A packaging concept for sandalwood oil, built around Indian cultural references and symbolic storytelling.",
+    "description": "Sandalum is a packaging concept for sandalwood oil that uses color, motifs and symbols to communicate the product's cultural and sensory context. The project responds to the need for packaging that not only presents the oil aesthetically, but also suggests the spiritual, medicinal and historical importance associated with sandalwood. Its visual system creates a compact identity with narrative value. The result is a concise packaging proposal that feels distinctive, warm and connected to the origin of the product.",
+    "featured": false,
+    "gallery": [
+      "assets/images/sandalum/01.png"
+    ],
+    "galleryRows": [
+      ["assets/images/sandalum/01.png"]
+    ]
+  }
+]
