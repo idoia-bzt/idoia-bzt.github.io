@@ -1,0 +1,73 @@
+[
+  {
+    "slug": "dilin",
+    "cover": "PRODUCT/Dilin/PORTADA DILIN",
+    "groups": {
+      "main": "PRODUCT/Dilin/RENDERS VICCARBE"
+    }
+  },
+  {
+    "slug": "dessau",
+    "cover": "PRODUCT/Dessau/PORTADA DESSAU",
+    "groups": {
+      "indoor": "PRODUCT/Dessau/renders Punt/INDOOR",
+      "outdoor": "PRODUCT/Dessau/renders Punt/OUTDOOR"
+    }
+  },
+  {
+    "slug": "zizi",
+    "cover": "PRODUCT/Zizi/PORTADA ZIZI",
+    "groups": {
+      "main": "PRODUCT/Zizi/RENDERS ZIZI"
+    }
+  },
+  {
+    "slug": "mio",
+    "cover": "PRODUCT/MiO/PORTADA MIO",
+    "groups": {
+      "main": "PRODUCT/MiO/renders MiO"
+    }
+  },
+  {
+    "slug": "harmony",
+    "cover": "PRODUCT/Aldap/PORTADA",
+    "groups": {
+      "aldap": "PRODUCT/Aldap/renders"
+    }
+  },
+  {
+    "slug": "ixa",
+    "cover": "PACKAGING/Ixa/PORTADA ISABEL",
+    "groups": {
+      "main": "PACKAGING/Ixa/RENDERS ISABEL"
+    }
+  },
+  {
+    "slug": "auka",
+    "cover": "PACKAGING/Auka/PORTADA IBILI",
+    "groups": {
+      "main": "PACKAGING/Auka/RENDERS IBILI"
+    }
+  },
+  {
+    "slug": "sandalum",
+    "cover": "PACKAGING/Sandalum/PORTADA SANDALUM",
+    "groups": {
+      "main": "PACKAGING/Sandalum/RENDERS SANDALUM"
+    }
+  },
+  {
+    "slug": "sweatshirt-design",
+    "cover": "GRAPHIC DESIGN/Sweatshirt design/PORTADA SUDADERA",
+    "groups": {
+      "main": "GRAPHIC DESIGN/Sweatshirt design/RENDERS SUDADERA"
+    }
+  },
+  {
+    "slug": "boisbuchet",
+    "cover": "OTHERS/BOISBUCHET/PORTADA",
+    "groups": {
+      "main": "OTHERS/BOISBUCHET/IMAGEN"
+    }
+  }
+]

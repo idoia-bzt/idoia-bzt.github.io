@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /WEB_DESIGN/
+Disallow: /data/
+Disallow: /scripts/
+Sitemap: https://idoia-bzt.github.io/sitemap.xml

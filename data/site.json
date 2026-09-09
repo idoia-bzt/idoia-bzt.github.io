@@ -1,0 +1,414 @@
+{
+  "url": "https://idoia-bzt.github.io",
+  "name": "Idoia Baztarrika Mazkiaran",
+  "email": "baztarrikaidoia@gmail.com",
+  "phone": "+34 638 836 504",
+  "instagram": "https://www.instagram.com/bzt_design",
+  "linkedin": "https://www.linkedin.com/in/idoia-baztarrika-mazkiaran-6623401ab/",
+  "location": {
+    "es": "Pamplona · San Sebastián, España",
+    "en": "Pamplona · San Sebastián, Spain"
+  },
+  "profile": {
+    "es": [
+      "Soy diseñadora industrial especializada en el desarrollo de producto y mobiliario, con un enfoque que integra funcionalidad, ergonomía y coherencia estética.",
+      "Trabajo desde la conceptualización y selección de materiales hasta el desarrollo técnico y la fabricación, buscando soluciones viables, duraderas y optimizadas.",
+      "Concibo el diseño como el equilibrio entre estética, funcionalidad y sostenibilidad, creando productos atractivos, útiles y responsables."
+    ],
+    "en": [
+      "I am an industrial designer specialising in product and furniture development, with an approach that brings together functionality, ergonomics and aesthetic coherence.",
+      "My work spans concept development and material selection through to technical development and manufacturing, seeking viable, durable and optimised solutions.",
+      "I see design as a balance between aesthetics, functionality and sustainability, creating attractive, useful and responsible products."
+    ]
+  },
+  "cv": [
+    {
+      "title": {
+        "es": "Formación académica",
+        "en": "Education"
+      },
+      "items": [
+        {
+          "title": {
+            "es": "Máster en Creatividad y Desarrollo de Producto",
+            "en": "Master’s Degree in Creativity and Product Development"
+          },
+          "detail": {
+            "es": "EASD Valencia · 2025–2026",
+            "en": "EASD Valencia · 2025–2026"
+          }
+        },
+        {
+          "title": {
+            "es": "Grado en Ingeniería en Diseño Industrial y Desarrollo de Producto",
+            "en": "Degree in Industrial Design and Product Development Engineering"
+          },
+          "detail": {
+            "es": "Universidad de Mondragón · 2021–2025",
+            "en": "Mondragon University · 2021–2025"
+          }
+        },
+        {
+          "title": {
+            "es": "Design e Comunicazione · POLITO",
+            "en": "Design e Comunicazione · POLITO"
+          },
+          "detail": {
+            "es": "Politecnico di Torino · Septiembre–febrero, 2024–2025",
+            "en": "Politecnico di Torino · September–February, 2024–2025"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Experiencia laboral",
+        "en": "Experience"
+      },
+      "items": [
+        {
+          "title": {
+            "es": "Punt Mobles",
+            "en": "Punt Mobles"
+          },
+          "detail": {
+            "es": "Oficina técnica, ventas y marketing · Marzo–julio de 2026",
+            "en": "Technical office, sales and marketing · March–July 2026"
+          }
+        },
+        {
+          "title": {
+            "es": "MU · Universidad de Mondragón",
+            "en": "MU · Mondragon University"
+          },
+          "detail": {
+            "es": "Ideación y desarrollo de un proyecto educativo en el departamento de Ingeniería de Diseño Industrial · Marzo–julio de 2025",
+            "en": "Ideation and development of an educational project in the Industrial Design Engineering department · March–July 2025"
+          }
+        },
+        {
+          "title": {
+            "es": "DHEMEN · Diseño Industrial",
+            "en": "DHEMEN · Industrial Design"
+          },
+          "detail": {
+            "es": "Prácticas extracurriculares · Junio–julio de 2023",
+            "en": "Extracurricular internship · June–July 2023"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Premios y reconocimientos",
+        "en": "Awards and recognition"
+      },
+      "items": [
+        {
+          "title": {
+            "es": "Vidrala Master Glass · Premio Accésits",
+            "en": "Vidrala Master Glass · Accésit award"
+          },
+          "detail": {
+            "es": "MiO · Sistema de alimentación infantil · 2026",
+            "en": "MiO · Children’s feeding system · 2026"
+          },
+          "project": "mio"
+        },
+        {
+          "title": {
+            "es": "HAU · Proyecto finalista",
+            "en": "HAU · Finalist project"
+          },
+          "detail": {
+            "es": "Concurso de diseño de objetos tradicionales vascos · 2023",
+            "en": "Traditional Basque Objects Design Competition · 2023"
+          }
+        },
+        {
+          "title": {
+            "es": "Diseño ganador · MU’13",
+            "en": "Winning design · MU’13"
+          },
+          "detail": {
+            "es": "Concurso de diseño de sudaderas de la Universidad de Mondragón · 2025",
+            "en": "Mondragon University sweatshirt design competition · 2025"
+          },
+          "project": "sweatshirt-design"
+        },
+        {
+          "title": {
+            "es": "Diseño ganador · MU’10",
+            "en": "Winning design · MU’10"
+          },
+          "detail": {
+            "es": "Concurso de diseño de sudaderas de la Universidad de Mondragón · 2021",
+            "en": "Mondragon University sweatshirt design competition · 2021"
+          },
+          "project": "sweatshirt-design"
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Herramientas digitales",
+        "en": "Digital tools"
+      },
+      "items": [
+        {
+          "title": {
+            "es": "Diseño 2D y 3D",
+            "en": "2D and 3D design"
+          },
+          "detail": {
+            "es": "SolidWorks · NX Unigraphics · Rhinoceros · AutoCAD · Inventor",
+            "en": "SolidWorks · NX Unigraphics · Rhinoceros · AutoCAD · Inventor"
+          }
+        },
+        {
+          "title": {
+            "es": "Renderizado",
+            "en": "Rendering"
+          },
+          "detail": {
+            "es": "KeyShot · Vizcom",
+            "en": "KeyShot · Vizcom"
+          }
+        },
+        {
+          "title": {
+            "es": "Diseño gráfico",
+            "en": "Graphic design"
+          },
+          "detail": {
+            "es": "Adobe Photoshop · Illustrator · InDesign",
+            "en": "Adobe Photoshop · Illustrator · InDesign"
+          }
+        },
+        {
+          "title": {
+            "es": "Ofimática",
+            "en": "Office software"
+          },
+          "detail": {
+            "es": "Microsoft Office",
+            "en": "Microsoft Office"
+          }
+        },
+        {
+          "title": {
+            "es": "Otras herramientas",
+            "en": "Other tools"
+          },
+          "detail": {
+            "es": "OpenLCA · CES Granta EduPack · MATLAB · Visual Studio C++ · Canva",
+            "en": "OpenLCA · CES Granta EduPack · MATLAB · Visual Studio C++ · Canva"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Idiomas",
+        "en": "Languages"
+      },
+      "items": [
+        {
+          "title": {
+            "es": "Euskera",
+            "en": "Basque"
+          },
+          "detail": {
+            "es": "Nativo · EGA · C1, EOIDNA",
+            "en": "Native · EGA · C1, EOIDNA"
+          }
+        },
+        {
+          "title": {
+            "es": "Inglés",
+            "en": "English"
+          },
+          "detail": {
+            "es": "C1, EOIP",
+            "en": "C1, EOIP"
+          }
+        },
+        {
+          "title": {
+            "es": "Italiano",
+            "en": "Italian"
+          },
+          "detail": {
+            "es": "A2, POLITO",
+            "en": "A2, POLITO"
+          }
+        },
+        {
+          "title": {
+            "es": "Francés",
+            "en": "French"
+          },
+          "detail": {
+            "es": "Nivel A2 cursado en EOIDNA",
+            "en": "A2 level studied at EOIDNA"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "es": "Formación complementaria",
+        "en": "Additional education"
+      },
+      "items": [
+        {
+          "title": {
+            "es": "Domaine de Boisbuchet",
+            "en": "Domaine de Boisbuchet"
+          },
+          "detail": {
+            "es": "Summer workshop · 2026",
+            "en": "Summer workshop · 2026"
+          },
+          "project": "boisbuchet"
+        },
+        {
+          "title": {
+            "es": "Beca · Malta Excel Winter School",
+            "en": "Scholarship · Malta Excel Winter School"
+          },
+          "detail": {
+            "es": "Proyecto de movilidad urbana sostenible financiado por la UE · 2024",
+            "en": "Sustainable urban mobility project funded by the EU · 2024"
+          }
+        },
+        {
+          "title": {
+            "es": "Pintura · Escuela Azurita",
+            "en": "Painting · Azurita Art School"
+          },
+          "detail": {
+            "es": "2010–actualidad",
+            "en": "2010–present"
+          }
+        }
+      ]
+    }
+  ],
+  "labels": {
+    "es": {
+      "role": "Diseñadora industrial",
+      "skip": "Saltar al contenido",
+      "nav": "Navegación principal",
+      "menu": "Menú",
+      "works": "Trabajos",
+      "about": "Sobre mí",
+      "contact": "Contacto",
+      "all": "Todos los proyectos",
+      "selected": "Proyectos seleccionados",
+      "viewWorks": "Ver proyectos",
+      "aboutMe": "Sobre mí",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "location": "Ubicación",
+      "social": "Redes",
+      "details": "Contacto",
+      "year": "Año",
+      "category": "Categoría",
+      "award": "Reconocimiento",
+      "gallery": "Galería de imágenes",
+      "groups": "Series de imágenes",
+      "enlarge": "Ampliar imagen",
+      "close": "Cerrar imagen",
+      "previous": "Imagen anterior",
+      "next": "Imagen siguiente",
+      "image": "Imagen",
+      "of": "de",
+      "resultsOne": "proyecto mostrado",
+      "results": "proyectos mostrados",
+      "filters": "Filtrar proyectos por categoría",
+      "notFound": "Proyecto no encontrado",
+      "notFoundText": "No hemos encontrado este proyecto. Puedes explorar los trabajos disponibles.",
+      "pageNotFound": "Página no encontrada",
+      "pageNotFoundText": "La página que buscas no está disponible. Puedes volver al inicio o explorar los proyectos.",
+      "choose": "Explora los proyectos",
+      "home": "Inicio",
+      "contactText": "Para colaboraciones, consultas sobre el portfolio u oportunidades de proyecto, no dudes en ponerte en contacto conmigo.",
+      "worksIntro": "Proyectos de producto, mobiliario, iluminación, packaging, diseño gráfico e instalaciones. Una exploración de las relaciones entre objeto, material, contexto y experiencia de uso.",
+      "homeIntro": "Diseño productos y mobiliario desde el concepto hasta el desarrollo técnico, con atención a la funcionalidad, la ergonomía y la coherencia estética.",
+      "homeAside": "Materiales, experimentación y detalle. Una práctica que busca crear objetos útiles, duraderos y responsables.",
+      "eyebrow": "Diseño de producto · Packaging · Diseño gráfico",
+      "videoText": "Dilin: una demostración visual del balanceo suave de la silla.",
+      "videoFallback": "Descargar el vídeo de Dilin",
+      "group": {
+        "main": "Imágenes del proyecto",
+        "indoor": "Interior",
+        "outdoor": "Exterior",
+        "aldap": "Aldap"
+      },
+      "categories": {
+        "Product Design": "Diseño de producto",
+        "Graphic Design": "Diseño gráfico",
+        "Packaging": "Packaging",
+        "Others": "Otros"
+      }
+    },
+    "en": {
+      "role": "Industrial Designer",
+      "skip": "Skip to content",
+      "nav": "Main navigation",
+      "menu": "Menu",
+      "works": "Works",
+      "about": "About",
+      "contact": "Contact",
+      "all": "All projects",
+      "selected": "Selected works",
+      "viewWorks": "View projects",
+      "aboutMe": "About me",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Location",
+      "social": "Social",
+      "details": "Contact details",
+      "year": "Year",
+      "category": "Category",
+      "award": "Recognition",
+      "gallery": "Image gallery",
+      "groups": "Image groups",
+      "enlarge": "Enlarge image",
+      "close": "Close image",
+      "previous": "Previous image",
+      "next": "Next image",
+      "image": "Image",
+      "of": "of",
+      "resultsOne": "project shown",
+      "results": "projects shown",
+      "filters": "Filter projects by category",
+      "notFound": "Project not found",
+      "notFoundText": "We could not find this project. You can explore the available work.",
+      "pageNotFound": "Page not found",
+      "pageNotFoundText": "The page you are looking for is unavailable. Return home or explore the projects.",
+      "choose": "Explore the projects",
+      "home": "Home",
+      "contactText": "For collaborations, portfolio enquiries or project opportunities, feel free to get in touch.",
+      "worksIntro": "Projects in product, furniture, lighting, packaging, graphic design and installations. An exploration of the relationships between objects, materials, context and user experience.",
+      "homeIntro": "I design products and furniture from concept to technical development, with attention to functionality, ergonomics and aesthetic coherence.",
+      "homeAside": "Materials, experimentation and detail. A practice that seeks to create useful, durable and responsible objects.",
+      "eyebrow": "Product design · Packaging · Graphic design",
+      "videoText": "Dilin: a visual demonstration of the chair’s gentle rocking movement.",
+      "videoFallback": "Download the Dilin video",
+      "group": {
+        "main": "Project images",
+        "indoor": "Indoor",
+        "outdoor": "Outdoor",
+        "aldap": "Aldap"
+      },
+      "categories": {
+        "Product Design": "Product Design",
+        "Graphic Design": "Graphic Design",
+        "Packaging": "Packaging",
+        "Others": "Others"
+      }
+    }
+  }
+}

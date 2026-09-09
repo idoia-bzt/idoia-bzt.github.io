@@ -1,253 +1,197 @@
-const DATA_URL = "data/projects.json";
+﻿/* Progressive enhancement: all pages and project content work without JavaScript. */
+(() => {
+  'use strict';
+  document.documentElement.classList.add('js');
+  const syncLanguages = () => window.syncLanguageLinks?.();
 
-const categoryLabels = {
-  all: "All works",
-  "Product Design": "Product Design",
-  "Graphic Design": "Graphic Design",
-  Packaging: "Packaging"
-};
-
-const featuredOrder = ["dilin", "dessau", "zizi", "tiles"];
-
-document.addEventListener("DOMContentLoaded", () => {
-  markActiveNavigation();
-  initMenuToggle();
-  renderPage();
-});
-
-async function getProjects() {
-  const response = await fetch(DATA_URL);
-  if (!response.ok) {
-    throw new Error(`Could not load ${DATA_URL}`);
-  }
-  return response.json();
-}
-
-async function renderPage() {
-  const body = document.body;
-
-  try {
-    const projects = await getProjects();
-
-    if (body.dataset.page === "home") {
-      renderHome(projects);
-    }
-
-    if (body.dataset.page === "works") {
-      initWorks(projects);
-    }
-
-    if (body.dataset.page === "project") {
-      renderProject(projects);
-    }
-  } catch (error) {
-    const target = document.querySelector("[data-project-grid], [data-project-detail], [data-featured-grid]");
-    if (target) {
-      target.innerHTML = `<p class="notice">Project data could not be loaded. Please view the site through a local or GitHub Pages server.</p>`;
-    }
-    console.error(error);
-  }
-}
-
-function markActiveNavigation() {
-  const current = location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll("[data-nav]").forEach((link) => {
-    const href = link.getAttribute("href");
-    if (href === current || (current === "" && href === "index.html") || (current === "project.html" && href === "works.html")) {
-      link.setAttribute("aria-current", "page");
-    }
-  });
-}
-
-function initMenuToggle() {
-  const toggle = document.querySelector("[data-menu-toggle]");
-  const nav = document.querySelector("[data-site-nav]");
-  if (!toggle || !nav) return;
-
-  toggle.addEventListener("click", () => {
-    const expanded = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!expanded));
-    nav.classList.toggle("is-open", !expanded);
-  });
-}
-
-function renderHome(projects) {
-  const grid = document.querySelector("[data-featured-grid]");
-  if (!grid) return;
-
-  const selected = featuredOrder
-    .map((slug) => projects.find((project) => project.slug === slug))
-    .filter(Boolean);
-  grid.innerHTML = selected.map((project, index) => projectCard(project, index === 0 ? "project-card--large" : "")).join("");
-}
-
-function initWorks(projects) {
-  const grid = document.querySelector("[data-project-grid]");
-  const filters = document.querySelectorAll("[data-filter]");
-  if (!grid) return;
-
-  const params = new URLSearchParams(location.search);
-  let active = params.get("category") || "all";
-
-  const render = () => {
-    const visible = active === "all" ? projects : projects.filter((project) => project.category === active);
-    grid.innerHTML = visible.map((project) => projectCard(project)).join("");
-
-    filters.forEach((button) => {
-      const isActive = button.dataset.filter === active;
-      button.classList.toggle("is-active", isActive);
-      button.setAttribute("aria-pressed", String(isActive));
-    });
+  const toggle = document.querySelector('[data-menu-toggle]');
+  const nav = document.querySelector('[data-site-nav]');
+  const mobile = matchMedia('(max-width: 720px)');
+  const closeMenu = (restoreFocus = false) => {
+    if (!toggle || !nav) return;
+    toggle.setAttribute('aria-expanded', 'false');
+    nav.classList.remove('is-open');
+    if (restoreFocus) toggle.focus();
   };
-
-  filters.forEach((button) => {
-    button.addEventListener("click", () => {
-      active = button.dataset.filter;
-      const nextUrl = active === "all" ? "works.html" : `works.html?category=${encodeURIComponent(active)}`;
-      history.replaceState(null, "", nextUrl);
-      render();
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') !== 'true';
+      toggle.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+      if (open) nav.querySelector('a')?.focus();
     });
-  });
-
-  render();
-}
-
-function renderProject(projects) {
-  const detail = document.querySelector("[data-project-detail]");
-  if (!detail) return;
-
-  const params = new URLSearchParams(location.search);
-  const slug = params.get("slug") || projects[0].slug;
-  const project = projects.find((item) => item.slug === slug);
-
-  if (!project) {
-    detail.innerHTML = `<p class="notice">Project not found. <a href="works.html">Return to works</a>.</p>`;
-    return;
+    nav.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') closeMenu(true);
+    });
+    document.addEventListener('click', event => {
+      if (!event.target.closest('.site-header')) closeMenu();
+    });
+    mobile.addEventListener('change', () => closeMenu());
   }
 
-  document.title = `${project.title} - Idoia Baztarrika`;
-
-  detail.innerHTML = `
-    <article class="project-detail">
-      <nav class="breadcrumb" aria-label="Project breadcrumb">
-        <a href="works.html">Works</a>
-        <span>${project.category}</span>
-      </nav>
-
-      <header class="project-hero">
-        <div class="project-hero__text">
-          <p class="eyebrow">${project.category}</p>
-          <h1>${project.title}</h1>
-          <p class="project-subtitle">${project.subtitle}</p>
-        </div>
-        <figure class="project-hero__image">
-          <img src="${project.cover}" alt="${project.title} cover image">
-        </figure>
-      </header>
-
-      <section class="project-description section-grid" aria-label="Project description">
-        <p>${project.description}</p>
-        <dl class="meta-list">
-          <div><dt>Year</dt><dd>${project.year}</dd></div>
-          <div><dt>Category</dt><dd>${project.category}</dd></div>
-        </dl>
-      </section>
-
-      ${project.video ? projectVideo(project) : ""}
-      ${project.imageSections ? sectionedGallery(project) : standardGallery(project.galleryRows || project.gallery, project.title)}
-    </article>
-  `;
-
-  initProjectSections();
-}
-
-function projectCard(project, extraClass = "") {
-  return `
-    <a class="project-card ${extraClass}" href="project.html?slug=${encodeURIComponent(project.slug)}" aria-label="Open ${project.title}">
-      <figure class="project-card__image">
-        <img src="${project.cover}" alt="${project.title} cover image" loading="lazy">
-      </figure>
-      <div class="project-card__body">
-        <h2>${project.title}</h2>
-        <p>${project.category}</p>
-      </div>
-    </a>
-  `;
-}
-
-function standardGallery(rows, title) {
-  const galleryRows = normalizeGalleryRows(rows);
-  let imageIndex = 0;
-
-  return `
-    <section class="gallery" aria-label="${title} image gallery">
-      ${galleryRows.map((row) => `
-        <div class="gallery__row" style="--gallery-columns: ${row.length}">
-          ${row.map((image) => {
-            imageIndex += 1;
-            return `
-              <figure class="gallery__item">
-                <img src="${image}" alt="${title} project image ${imageIndex}" loading="lazy">
-              </figure>
-            `;
-          }).join("")}
-        </div>
-      `).join("")}
-    </section>
-  `;
-}
-
-function normalizeGalleryRows(items = []) {
-  return items.map((item) => (Array.isArray(item) ? item : [item]));
-}
-
-function projectVideo(project) {
-  return `
-    <section class="project-video" aria-label="${project.title} video">
-      <video controls playsinline preload="metadata">
-        <source src="${project.video.src}" type="${project.video.type}">
-      </video>
-    </section>
-  `;
-}
-
-function sectionedGallery(project) {
-  return `
-    <section class="project-views" aria-label="${project.title} visual sections">
-      <div class="section-tabs" role="tablist" aria-label="${project.title} image groups">
-        ${project.imageSections.map((section, index) => `
-          <button class="filter-button ${index === 0 ? "is-active" : ""}" type="button" role="tab" aria-selected="${index === 0}" data-section-tab="${section.label}">
-            ${section.label}
-          </button>
-        `).join("")}
-      </div>
-      ${project.imageSections.map((section, index) => `
-        <div class="section-gallery ${index === 0 ? "is-active" : ""}" data-section-panel="${section.label}">
-          ${standardGallery(section.rows || section.images, `${project.title} ${section.label}`)}
-        </div>
-      `).join("")}
-    </section>
-  `;
-}
-
-function initProjectSections() {
-  const tabs = document.querySelectorAll("[data-section-tab]");
-  const panels = document.querySelectorAll("[data-section-panel]");
-  if (!tabs.length || !panels.length) return;
-
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const active = tab.dataset.sectionTab;
-
-      tabs.forEach((item) => {
-        const isActive = item.dataset.sectionTab === active;
-        item.classList.toggle("is-active", isActive);
-        item.setAttribute("aria-selected", String(isActive));
-      });
-
-      panels.forEach((panel) => {
-        panel.classList.toggle("is-active", panel.dataset.sectionPanel === active);
-      });
+  const filters = document.querySelector('[data-filters]');
+  if (filters) {
+    const buttons = [...filters.querySelectorAll('[data-filter]')];
+    const cards = [...document.querySelectorAll('[data-project-grid] [data-project-link]')];
+    const status = document.querySelector('[data-filter-status]');
+    const allowed = new Set(buttons.map(button => button.dataset.filter));
+    function filterFromUrl() {
+      const url = new URL(location.href);
+      let category = url.searchParams.get('category') || 'all';
+      if (!allowed.has(category)) {
+        category = 'all';
+        url.searchParams.delete('category');
+        history.replaceState(null, '', url);
+      }
+      for (const card of cards) card.hidden = category !== 'all' && card.dataset.category !== category;
+      for (const button of buttons) {
+        const active = button.dataset.filter === category;
+        button.setAttribute('aria-pressed', String(active));
+        button.classList.toggle('is-active', active);
+      }
+      const visibleCount = cards.filter(card => !card.hidden).length;
+      status.textContent = `${visibleCount} ${visibleCount === 1 ? status.dataset.countOne : status.dataset.countLabel}`;
+      syncLanguages();
+    }
+    filters.addEventListener('click', event => {
+      const button = event.target.closest('[data-filter]');
+      if (!button || !filters.contains(button)) return;
+      const url = new URL(location.href);
+      if (button.dataset.filter === 'all') url.searchParams.delete('category');
+      else url.searchParams.set('category', button.dataset.filter);
+      if (url.href !== location.href) history.pushState(null, '', url);
+      filterFromUrl();
     });
-  });
-}
+    addEventListener('popstate', filterFromUrl);
+    filterFromUrl();
+  }
+
+  const tablist = document.querySelector('[data-section-tabs]');
+  if (tablist) {
+    const tabs = [...tablist.querySelectorAll('[data-section-tab]')];
+    const panels = [...document.querySelectorAll('[data-section-panel]')];
+    tablist.setAttribute('role', 'tablist');
+    tabs.forEach(tab => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', tab.dataset.sectionTab);
+    });
+    panels.forEach(panel => {
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', `tab-${panel.dataset.sectionPanel}`);
+    });
+    function activate(tab, updateUrl = true) {
+      tabs.forEach(item => {
+        const active = item === tab;
+        item.setAttribute('aria-selected', String(active));
+        item.tabIndex = active ? 0 : -1;
+        item.classList.toggle('is-active', active);
+      });
+      panels.forEach(panel => { panel.hidden = panel.id !== tab.dataset.sectionTab; });
+      if (updateUrl) {
+        const url = new URL(location.href);
+        url.hash = tab.dataset.sectionTab;
+        history.replaceState(null, '', url);
+      }
+      syncLanguages();
+    }
+    function restoreTab() {
+      const selected = tabs.find(tab => `#${tab.dataset.sectionTab}` === location.hash) || tabs[0];
+      activate(selected, false);
+    }
+    tablist.addEventListener('click', event => {
+      const tab = event.target.closest('[data-section-tab]');
+      if (!tab) return;
+      event.preventDefault();
+      activate(tab);
+    });
+    tablist.addEventListener('keydown', event => {
+      const index = tabs.indexOf(document.activeElement);
+      if (index < 0) return;
+      if (event.key === ' ' || event.key === 'Enter') {
+        event.preventDefault();
+        activate(tabs[index]);
+        return;
+      }
+      const positions = { ArrowRight:(index + 1) % tabs.length, ArrowLeft:(index + tabs.length - 1) % tabs.length, Home:0, End:tabs.length - 1 };
+      if (!(event.key in positions)) return;
+      event.preventDefault();
+      const next = positions[event.key];
+      tabs.forEach((tab, i) => { tab.tabIndex = i === next ? 0 : -1; });
+      tabs[next].focus();
+    });
+    addEventListener('hashchange', restoreTab);
+    restoreTab();
+  }
+
+  const rows = [...document.querySelectorAll('.gallery__row[role="group"]')];
+  function updateScrollableRows() {
+    for (const row of rows) {
+      if (row.scrollWidth > row.clientWidth + 1) row.tabIndex = 0;
+      else row.removeAttribute('tabindex');
+    }
+  }
+  updateScrollableRows();
+  addEventListener('resize', updateScrollableRows);
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(updateScrollableRows);
+    rows.forEach(row => observer.observe(row));
+  }
+  if (tablist) tablist.addEventListener('click', updateScrollableRows);
+
+  const viewer = document.querySelector('[data-image-viewer]');
+  if (viewer && typeof viewer.showModal === 'function') {
+    let images = [];
+    let selected = 0;
+    let trigger = null;
+    const full = viewer.querySelector('[data-viewer-image]');
+    const count = viewer.querySelector('[data-viewer-count]');
+    const display = offset => {
+      selected = (selected + offset + images.length) % images.length;
+      const anchor = images[selected];
+      full.src = anchor.href;
+      full.alt = anchor.querySelector('img').alt;
+      count.textContent = `${selected + 1} / ${images.length}`;
+    };
+    document.addEventListener('click', event => {
+      const anchor = event.target.closest('[data-gallery-image]');
+      if (!anchor || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      images = [...document.querySelectorAll('[data-gallery-image]')].filter(item => !item.closest('[hidden]'));
+      selected = images.indexOf(anchor);
+      trigger = anchor;
+      display(0);
+      viewer.showModal();
+      document.body.classList.add('viewer-open');
+    });
+    viewer.querySelector('[data-viewer-close]').addEventListener('click', () => viewer.close());
+    viewer.querySelector('[data-viewer-previous]').addEventListener('click', () => display(-1));
+    viewer.querySelector('[data-viewer-next]').addEventListener('click', () => display(1));
+    viewer.addEventListener('keydown', event => {
+      if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+        event.preventDefault();
+        display(event.key === 'ArrowRight' ? 1 : -1);
+      }
+    });
+    viewer.addEventListener('close', () => {
+      document.body.classList.remove('viewer-open');
+      full.removeAttribute('src');
+      trigger?.focus();
+    });
+  }
+
+  if (document.body.dataset.page === 'legacy') {
+    const slug = new URL(location.href).searchParams.get('slug');
+    if (slug) {
+      const target = [...document.querySelectorAll('[data-project-link]')].find(link => link.dataset.projectLink === slug);
+      if (target) {
+        const destination = new URL(target.href);
+        destination.hash = location.hash;
+        location.replace(destination.href);
+      } else {
+        for (const el of document.querySelectorAll('[data-not-found]')) el.textContent = el.dataset.notFound;
+        document.title = document.querySelector('h1').textContent + ' — Idoia Baztarrika';
+      }
+    }
+  }
+})();

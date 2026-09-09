@@ -1,0 +1,11 @@
+# Exclude source material when publishing a branch through Jekyll.
+exclude:
+  - WEB_DESIGN
+  - data
+  - scripts
+  - tests
+  - dist
+  - start-server.ps1
+  - README.md
+  - package.json
+  - package-lock.json

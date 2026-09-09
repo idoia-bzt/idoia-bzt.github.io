@@ -1,0 +1,2467 @@
+{
+    "dilin":  {
+                  "cover":  {
+                                "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/PORTADA DILIN/2x_elimina las sillas@1  y coloca este balancín@2  en lugar de las sillas.png",
+                                "hash":  "3145260517B01CC65CFF2042C6DE03A7F457BD8E1C74FEDF7349C26F9BC5B496",
+                                "quality":  95,
+                                "variants":  [
+                                                 {
+                                                     "src":  "assets/images/dilin/cover-480.jpg",
+                                                     "width":  480,
+                                                     "height":  270
+                                                 },
+                                                 {
+                                                     "src":  "assets/images/dilin/cover-960.jpg",
+                                                     "width":  960,
+                                                     "height":  540
+                                                 },
+                                                 {
+                                                     "src":  "assets/images/dilin/cover-1600.jpg",
+                                                     "width":  1600,
+                                                     "height":  900
+                                                 },
+                                                 {
+                                                     "src":  "assets/images/dilin/cover-2400.jpg",
+                                                     "width":  2400,
+                                                     "height":  1350
+                                                 }
+                                             ]
+                            },
+                  "images":  [
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/1.png",
+                                     "hash":  "36A4241C54ACBB7DF17B6E4FC6C3166C522E2DB9543BF144064A29BDADFC582C",
+                                     "group":  "main",
+                                     "row":  1,
+                                     "position":  0,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-1-0-480.jpg",
+                                                          "width":  480,
+                                                          "height":  268
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-1-0-960.jpg",
+                                                          "width":  960,
+                                                          "height":  536
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-1-0-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  893
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-1-0-2400.jpg",
+                                                          "width":  2400,
+                                                          "height":  1340
+                                                      }
+                                                  ]
+                                 },
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/2_1.png",
+                                     "hash":  "A6E9771AC88CA73AEC54EB174E5690FDFDFA40DB3A056ACD80A320DCA059192E",
+                                     "group":  "main",
+                                     "row":  2,
+                                     "position":  1,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-1-480.jpg",
+                                                          "width":  480,
+                                                          "height":  251
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-1-960.jpg",
+                                                          "width":  960,
+                                                          "height":  502
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-1-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  836
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-1-2400.jpg",
+                                                          "width":  2400,
+                                                          "height":  1255
+                                                      }
+                                                  ]
+                                 },
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/2_2.png",
+                                     "hash":  "53FE10DD57DB46BE0C7627DE1FB105833BB222F50DA90BDA87AF1B3605C75C5D",
+                                     "group":  "main",
+                                     "row":  2,
+                                     "position":  2,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-2-480.jpg",
+                                                          "width":  480,
+                                                          "height":  617
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-2-960.jpg",
+                                                          "width":  960,
+                                                          "height":  1234
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-2-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  2057
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-2-2-1792.jpg",
+                                                          "width":  1792,
+                                                          "height":  2304
+                                                      }
+                                                  ]
+                                 },
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/3_1.png",
+                                     "hash":  "13861E86003E41510155D5CBA0B38B6FD27C9F5C9ECED13E14DE2633A2C4B219",
+                                     "group":  "main",
+                                     "row":  3,
+                                     "position":  1,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-1-480.jpg",
+                                                          "width":  480,
+                                                          "height":  480
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-1-960.jpg",
+                                                          "width":  960,
+                                                          "height":  960
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-1-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  1600
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-1-2048.jpg",
+                                                          "width":  2048,
+                                                          "height":  2048
+                                                      }
+                                                  ]
+                                 },
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/3_2.png",
+                                     "hash":  "7A0EC95176DC39BC57396023201A4D99A6A70F716B2F11D9B6D937575F417498",
+                                     "group":  "main",
+                                     "row":  3,
+                                     "position":  2,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-2-480.jpg",
+                                                          "width":  480,
+                                                          "height":  480
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-2-960.jpg",
+                                                          "width":  960,
+                                                          "height":  960
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-2-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  1600
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-3-2-2048.jpg",
+                                                          "width":  2048,
+                                                          "height":  2048
+                                                      }
+                                                  ]
+                                 },
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/4_1.png",
+                                     "hash":  "462393A08EA8FB296A5A40300A6B98122F641AF89B9E94F50D064CB40080A02D",
+                                     "group":  "main",
+                                     "row":  4,
+                                     "position":  1,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-1-480.jpg",
+                                                          "width":  480,
+                                                          "height":  480
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-1-960.jpg",
+                                                          "width":  960,
+                                                          "height":  960
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-1-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  1600
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-1-2048.jpg",
+                                                          "width":  2048,
+                                                          "height":  2048
+                                                      }
+                                                  ]
+                                 },
+                                 {
+                                     "source":  "WEB_DESIGN/WORKS/PRODUCT/Dilin/RENDERS VICCARBE/4_2.png",
+                                     "hash":  "0F88235AD335173267E3D14A11C999E184B0CAA08194287811446AAFD2E67C4D",
+                                     "group":  "main",
+                                     "row":  4,
+                                     "position":  2,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-2-480.jpg",
+                                                          "width":  480,
+                                                          "height":  480
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-2-960.jpg",
+                                                          "width":  960,
+                                                          "height":  960
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-2-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  1600
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/dilin/main-4-2-2048.jpg",
+                                                          "width":  2048,
+                                                          "height":  2048
+                                                      }
+                                                  ]
+                                 }
+                             ]
+              },
+    "dessau":  {
+                   "cover":  {
+                                 "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/PORTADA DESSAU/1_portada DESSAU.png",
+                                 "hash":  "8EB64FAF6EDAD0D44053AB23A09F7D34A8DE770821BE21A64FBF1C873EC7DE9C",
+                                 "quality":  95,
+                                 "variants":  [
+                                                  {
+                                                      "src":  "assets/images/dessau/cover-480.jpg",
+                                                      "width":  480,
+                                                      "height":  270
+                                                  },
+                                                  {
+                                                      "src":  "assets/images/dessau/cover-960.jpg",
+                                                      "width":  960,
+                                                      "height":  540
+                                                  },
+                                                  {
+                                                      "src":  "assets/images/dessau/cover-1600.jpg",
+                                                      "width":  1600,
+                                                      "height":  900
+                                                  },
+                                                  {
+                                                      "src":  "assets/images/dessau/cover-2400.jpg",
+                                                      "width":  2400,
+                                                      "height":  1350
+                                                  }
+                                              ]
+                             },
+                   "images":  [
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/1_1.png",
+                                      "hash":  "201C6DF1ED405466BA6F2433C24B8F706CF1DF45430E23BA42F1CD1F0E798A06",
+                                      "group":  "indoor",
+                                      "row":  1,
+                                      "position":  1,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-1-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-1-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-1-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-1-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/1_2.png",
+                                      "hash":  "73AAB791305A0BCA210678E3F2591291A870734E4E1D31991FC344D0D26866D4",
+                                      "group":  "indoor",
+                                      "row":  1,
+                                      "position":  2,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-2-480.jpg",
+                                                           "width":  480,
+                                                           "height":  480
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-2-960.jpg",
+                                                           "width":  960,
+                                                           "height":  960
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-2-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  1600
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-1-2-2048.jpg",
+                                                           "width":  2048,
+                                                           "height":  2048
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/4.png",
+                                      "hash":  "4A793A714461939CEFA9B4812FC941F8C698A22EAF50A15A957C1FF51DE4B1EE",
+                                      "group":  "indoor",
+                                      "row":  4,
+                                      "position":  0,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-4-0-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-4-0-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-4-0-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-4-0-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/5_1.png",
+                                      "hash":  "1367A9AB02C9351B083CD23C6AF9051922D21A659858BB680A34CAC5A5A3F0A3",
+                                      "group":  "indoor",
+                                      "row":  5,
+                                      "position":  1,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-1-480.jpg",
+                                                           "width":  480,
+                                                           "height":  480
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-1-960.jpg",
+                                                           "width":  960,
+                                                           "height":  960
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-1-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  1600
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-1-2048.jpg",
+                                                           "width":  2048,
+                                                           "height":  2048
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/5_2.png",
+                                      "hash":  "60828CB43BB0A4CB6E7F9FE5A616DFEC413634B85242C5DB5C7195A3F6B2A19D",
+                                      "group":  "indoor",
+                                      "row":  5,
+                                      "position":  2,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-2-480.jpg",
+                                                           "width":  480,
+                                                           "height":  480
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-2-960.jpg",
+                                                           "width":  960,
+                                                           "height":  960
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-2-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  1600
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-5-2-2048.jpg",
+                                                           "width":  2048,
+                                                           "height":  2048
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/6_1.png",
+                                      "hash":  "A1E1E3AB4E6F681B207BBEA8AF9A2AE5578C61AA1D5F393572F9069E80EFB208",
+                                      "group":  "indoor",
+                                      "row":  6,
+                                      "position":  1,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-1-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-1-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-1-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-1-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/INDOOR/6_2.png",
+                                      "hash":  "889E5E71644B61918FEDA2733AC60416F1F6D4CD8AFBF43CC961A7AA98800F4F",
+                                      "group":  "indoor",
+                                      "row":  6,
+                                      "position":  2,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-2-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-2-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-2-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/indoor-6-2-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/1.png",
+                                      "hash":  "9584F1B0FBE1B15772881CD236BDF23EB5A1F70B168C9D75148FE9DDCFE6935B",
+                                      "group":  "outdoor",
+                                      "row":  1,
+                                      "position":  0,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-1-0-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-1-0-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-1-0-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-1-0-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/2_1.png",
+                                      "hash":  "05D9F99C45C5CC37D96E8B7D63759BECE7427B1138AE4D933086C941B8AEDF39",
+                                      "group":  "outdoor",
+                                      "row":  2,
+                                      "position":  1,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-1-480.jpg",
+                                                           "width":  480,
+                                                           "height":  480
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-1-960.jpg",
+                                                           "width":  960,
+                                                           "height":  960
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-1-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  1600
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-1-2048.jpg",
+                                                           "width":  2048,
+                                                           "height":  2048
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/2_2.png",
+                                      "hash":  "5D98489375C5A5B79CE281FC82A51DF5A12BB52CCBEE041BD7D74C6AA9F190A4",
+                                      "group":  "outdoor",
+                                      "row":  2,
+                                      "position":  2,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-2-480.jpg",
+                                                           "width":  480,
+                                                           "height":  480
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-2-960.jpg",
+                                                           "width":  960,
+                                                           "height":  960
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-2-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  1600
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-2-2-2048.jpg",
+                                                           "width":  2048,
+                                                           "height":  2048
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/3.png",
+                                      "hash":  "EDA0272E8AFBBA5E8835E38CC9275045C390A8D534576D26B9741FD76261E4DA",
+                                      "group":  "outdoor",
+                                      "row":  3,
+                                      "position":  0,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-3-0-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-3-0-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-3-0-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-3-0-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/4_1.png",
+                                      "hash":  "83A2B27FC2064D06161DECE430739471613A1E6B50C5169B251315CE3F97B66F",
+                                      "group":  "outdoor",
+                                      "row":  4,
+                                      "position":  1,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-1-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-1-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-1-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-1-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/4_2.png",
+                                      "hash":  "6093F7D7712590640AA754FFFA603BE442731EC67F259FFDF87FF10A64CA482D",
+                                      "group":  "outdoor",
+                                      "row":  4,
+                                      "position":  2,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-2-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-2-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-2-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-4-2-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/5_1.png",
+                                      "hash":  "8EB5564C6D5980BE3C5CEF2D92B5D30B5C54CC16F23DA6F33A961B08A6D61B19",
+                                      "group":  "outdoor",
+                                      "row":  5,
+                                      "position":  1,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-1-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-1-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-1-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-1-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/5_2.png",
+                                      "hash":  "FE203783469245669BFFE50659D17F8DBCA58D53592301BF2071887B50076F3F",
+                                      "group":  "outdoor",
+                                      "row":  5,
+                                      "position":  2,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-2-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-2-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-2-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-5-2-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  },
+                                  {
+                                      "source":  "WEB_DESIGN/WORKS/PRODUCT/Dessau/renders Punt/OUTDOOR/6.png",
+                                      "hash":  "02C26D87DFDD9E45635AD1449CB8781257C9B496957EB684F7919B6396FFCF7A",
+                                      "group":  "outdoor",
+                                      "row":  6,
+                                      "position":  0,
+                                      "variants":  [
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-6-0-480.jpg",
+                                                           "width":  480,
+                                                           "height":  274
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-6-0-960.jpg",
+                                                           "width":  960,
+                                                           "height":  549
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-6-0-1600.jpg",
+                                                           "width":  1600,
+                                                           "height":  914
+                                                       },
+                                                       {
+                                                           "src":  "assets/images/dessau/outdoor-6-0-2400.jpg",
+                                                           "width":  2400,
+                                                           "height":  1371
+                                                       }
+                                                   ]
+                                  }
+                              ]
+               },
+    "zizi":  {
+                 "cover":  {
+                               "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/PORTADA ZIZI/YELLOW EN ESTANTERÍA.png",
+                               "hash":  "13E4F337F7BD47AA529CDD8EC0C1FE66A40E13486BDC4C1F074E1F82A0E8CD0B",
+                               "quality":  95,
+                               "variants":  [
+                                                {
+                                                    "src":  "assets/images/zizi/cover-480.jpg",
+                                                    "width":  480,
+                                                    "height":  270
+                                                },
+                                                {
+                                                    "src":  "assets/images/zizi/cover-960.jpg",
+                                                    "width":  960,
+                                                    "height":  540
+                                                },
+                                                {
+                                                    "src":  "assets/images/zizi/cover-1600.jpg",
+                                                    "width":  1600,
+                                                    "height":  900
+                                                },
+                                                {
+                                                    "src":  "assets/images/zizi/cover-2311.jpg",
+                                                    "width":  2311,
+                                                    "height":  1300
+                                                }
+                                            ]
+                           },
+                 "images":  [
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/1_1.png",
+                                    "hash":  "3973A92654DBA9D2B61A52EBC87F4245647A66222625BB8386FF83D4F29B0857",
+                                    "group":  "main",
+                                    "row":  1,
+                                    "position":  1,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-1-480.jpg",
+                                                         "width":  480,
+                                                         "height":  320
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-1-960.jpg",
+                                                         "width":  960,
+                                                         "height":  640
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-1-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  1067
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-1-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1600
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/1_2.png",
+                                    "hash":  "5094807BBA4239E7C20ABDEBCC7B21E3AB4B938AF3DD8F7777696F37C7A3E392",
+                                    "group":  "main",
+                                    "row":  1,
+                                    "position":  2,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-2-480.jpg",
+                                                         "width":  480,
+                                                         "height":  274
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-2-960.jpg",
+                                                         "width":  960,
+                                                         "height":  549
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-2-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  914
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-1-2-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1371
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/2_1.png",
+                                    "hash":  "15119D05CF41D06FDB3F01A4E18BC016AE48B93DD576811D537FE4439635B8C9",
+                                    "group":  "main",
+                                    "row":  2,
+                                    "position":  1,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-1-480.jpg",
+                                                         "width":  480,
+                                                         "height":  273
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-1-960.jpg",
+                                                         "width":  960,
+                                                         "height":  547
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-1-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  912
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-1-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1367
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/2_2.png",
+                                    "hash":  "F07B90DCF0A05B9489B1949557879836E8B84BA303276B06F2E92F44018B4D55",
+                                    "group":  "main",
+                                    "row":  2,
+                                    "position":  2,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-2-480.jpg",
+                                                         "width":  480,
+                                                         "height":  274
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-2-960.jpg",
+                                                         "width":  960,
+                                                         "height":  549
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-2-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  914
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-2-2-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1371
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/3_1.png",
+                                    "hash":  "E13C9CB596D911357D1A252C0821EF7DBB1745A851C3930A19EA39D299889A9E",
+                                    "group":  "main",
+                                    "row":  3,
+                                    "position":  1,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-1-480.jpg",
+                                                         "width":  480,
+                                                         "height":  274
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-1-960.jpg",
+                                                         "width":  960,
+                                                         "height":  549
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-1-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  914
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-1-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1371
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/3_2.png",
+                                    "hash":  "B5336927B44F434737BC2DB726828A8EEEDDA30F360C432A725BFDA5DAFC4063",
+                                    "group":  "main",
+                                    "row":  3,
+                                    "position":  2,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-2-480.jpg",
+                                                         "width":  480,
+                                                         "height":  274
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-2-960.jpg",
+                                                         "width":  960,
+                                                         "height":  549
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-2-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  914
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-2-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1371
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PRODUCT/Zizi/RENDERS ZIZI/3_3.png",
+                                    "hash":  "A9D9428FDFB2C9C3A5C8E28B5673302673D04C92038FBF43222D3C41C0245506",
+                                    "group":  "main",
+                                    "row":  3,
+                                    "position":  3,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-3-480.jpg",
+                                                         "width":  480,
+                                                         "height":  658
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-3-960.jpg",
+                                                         "width":  960,
+                                                         "height":  1316
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-3-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  2193
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/zizi/main-3-3-1728.jpg",
+                                                         "width":  1728,
+                                                         "height":  2368
+                                                     }
+                                                 ]
+                                }
+                            ]
+             },
+    "mio":  {
+                "cover":  {
+                              "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/PORTADA MIO/PORTADA MIO.png",
+                              "hash":  "80C093E182E019D7271546AC56DCC94BD7D2FED1B46458FEDB38FD7AA0340272",
+                              "quality":  95,
+                              "variants":  [
+                                               {
+                                                   "src":  "assets/images/mio/cover-480.jpg",
+                                                   "width":  480,
+                                                   "height":  270
+                                               },
+                                               {
+                                                   "src":  "assets/images/mio/cover-960.jpg",
+                                                   "width":  960,
+                                                   "height":  540
+                                               },
+                                               {
+                                                   "src":  "assets/images/mio/cover-1600.jpg",
+                                                   "width":  1600,
+                                                   "height":  900
+                                               },
+                                               {
+                                                   "src":  "assets/images/mio/cover-2400.jpg",
+                                                   "width":  2400,
+                                                   "height":  1350
+                                               }
+                                           ]
+                          },
+                "images":  [
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/1_1.png",
+                                   "hash":  "66768309410759F5173834910297D7CB5A224BC66F088BA880372610B44F86E1",
+                                   "group":  "main",
+                                   "row":  1,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  277
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  554
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  924
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-1-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1386
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/1_2.png",
+                                   "hash":  "19228FF59803F38A5160BE84C6370C09C94645D31BEB6F6684265C8F77FC2D98",
+                                   "group":  "main",
+                                   "row":  1,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  250
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  500
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  834
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-1-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1251
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/3.png",
+                                   "hash":  "519360AEA91A2D00B99B62E416835B7AB8CBC7248830C6C7EE87C709A29F1954",
+                                   "group":  "main",
+                                   "row":  3,
+                                   "position":  0,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-3-0-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-3-0-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-3-0-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-3-0-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/4_1.png",
+                                   "hash":  "6007F0AB5B65C5C245235377D8A411BC466B807FC24ED2B6B8E0D12F6B94A4DA",
+                                   "group":  "main",
+                                   "row":  4,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  268
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  536
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  893
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-1-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1340
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/4_2.png",
+                                   "hash":  "EDC68BEF4C9A3FF8E78B251F9E21AA5D50B93E3C70B78FCB9F383FB39469DB88",
+                                   "group":  "main",
+                                   "row":  4,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  268
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  536
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  893
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-4-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1340
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/5_1.png",
+                                   "hash":  "CDAED25D10FE968324CC27D9D86B40CF84C22E7363537DEE9DC0D08A5AD679D5",
+                                   "group":  "main",
+                                   "row":  5,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-1-1920.jpg",
+                                                        "width":  1920,
+                                                        "height":  1080
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/5_2.png",
+                                   "hash":  "49BB7FA3E861C210D7C37162A60610E89A19FAA91A3FE5D1FB7C80A073294E9B",
+                                   "group":  "main",
+                                   "row":  5,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  268
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  536
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  893
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-5-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1340
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/6_1.png",
+                                   "hash":  "8446969A197935A36039C05A3715F7EFA36BC7062030946C693DA159EC216AFE",
+                                   "group":  "main",
+                                   "row":  6,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-1-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/6_2.png",
+                                   "hash":  "1F480FB5BB08FECBC194F7B4919C1C884625791976289596A83D61A3F6E8A008",
+                                   "group":  "main",
+                                   "row":  6,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-6-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PRODUCT/MiO/renders MiO/7.png",
+                                   "hash":  "5B59F1E2266499F21470BB94B5F21E57EDA4E41EEFC6CDB75D1A38DEDB50BBD8",
+                                   "group":  "main",
+                                   "row":  7,
+                                   "position":  0,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/mio/main-7-0-480.jpg",
+                                                        "width":  480,
+                                                        "height":  210
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-7-0-960.jpg",
+                                                        "width":  960,
+                                                        "height":  420
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-7-0-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  699
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/mio/main-7-0-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1049
+                                                    }
+                                                ]
+                               }
+                           ]
+            },
+    "harmony":  {
+                    "cover":  {
+                                  "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/PORTADA/0.png",
+                                  "hash":  "B51D4C401E4BAA49335A333E013A39A3289D6077970F9D86D22D0F0157B259C2",
+                                  "quality":  95,
+                                  "variants":  [
+                                                   {
+                                                       "src":  "assets/images/harmony/cover-480.jpg",
+                                                       "width":  480,
+                                                       "height":  274
+                                                   },
+                                                   {
+                                                       "src":  "assets/images/harmony/cover-960.jpg",
+                                                       "width":  960,
+                                                       "height":  549
+                                                   },
+                                                   {
+                                                       "src":  "assets/images/harmony/cover-1600.jpg",
+                                                       "width":  1600,
+                                                       "height":  914
+                                                   },
+                                                   {
+                                                       "src":  "assets/images/harmony/cover-2400.jpg",
+                                                       "width":  2400,
+                                                       "height":  1371
+                                                   }
+                                               ]
+                              },
+                    "images":  [
+                                   {
+                                       "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/renders/1_1.jpg",
+                                       "hash":  "068CE7AE702B28CC772A40DE2268AC99A0E3DF0B1032AA2E4C1502D726E53890",
+                                       "group":  "aldap",
+                                       "row":  1,
+                                       "position":  1,
+                                       "variants":  [
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-1-480.jpg",
+                                                            "width":  480,
+                                                            "height":  640
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-1-960.jpg",
+                                                            "width":  960,
+                                                            "height":  1280
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-1-1600.jpg",
+                                                            "width":  1600,
+                                                            "height":  2133
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-1-2400.jpg",
+                                                            "width":  2400,
+                                                            "height":  3200
+                                                        }
+                                                    ]
+                                   },
+                                   {
+                                       "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/renders/1_2.png",
+                                       "hash":  "8A5014C30C721758A83207D846BD8C008D2C4DAEBCE995EB2D1158447FF64D59",
+                                       "group":  "aldap",
+                                       "row":  1,
+                                       "position":  2,
+                                       "variants":  [
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-2-480.jpg",
+                                                            "width":  480,
+                                                            "height":  340
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-2-960.jpg",
+                                                            "width":  960,
+                                                            "height":  679
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-2-1600.jpg",
+                                                            "width":  1600,
+                                                            "height":  1132
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-1-2-1754.jpg",
+                                                            "width":  1754,
+                                                            "height":  1241
+                                                        }
+                                                    ]
+                                   },
+                                   {
+                                       "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/renders/2_1.png",
+                                       "hash":  "C5C25DFD15DE04DD874016675BCD13791AF0D9D1FDA66BB5BF2C1F235BB44BBB",
+                                       "group":  "aldap",
+                                       "row":  2,
+                                       "position":  1,
+                                       "variants":  [
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-1-480.jpg",
+                                                            "width":  480,
+                                                            "height":  340
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-1-960.jpg",
+                                                            "width":  960,
+                                                            "height":  679
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-1-1600.jpg",
+                                                            "width":  1600,
+                                                            "height":  1132
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-1-1754.jpg",
+                                                            "width":  1754,
+                                                            "height":  1241
+                                                        }
+                                                    ]
+                                   },
+                                   {
+                                       "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/renders/2_2.png",
+                                       "hash":  "23971BAC502202912C19831C4FB0CFEAAE17CEE2F013C641AD3A2C7F10216161",
+                                       "group":  "aldap",
+                                       "row":  2,
+                                       "position":  2,
+                                       "variants":  [
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-2-480.jpg",
+                                                            "width":  480,
+                                                            "height":  274
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-2-960.jpg",
+                                                            "width":  960,
+                                                            "height":  549
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-2-1600.jpg",
+                                                            "width":  1600,
+                                                            "height":  914
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-2-2-2400.jpg",
+                                                            "width":  2400,
+                                                            "height":  1371
+                                                        }
+                                                    ]
+                                   },
+                                   {
+                                       "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/renders/3_1.png",
+                                       "hash":  "E4AB43AC2D6B7890D98599A0BB2376447F22A3BE11F8D525E9E7E3F8B355D48A",
+                                       "group":  "aldap",
+                                       "row":  3,
+                                       "position":  1,
+                                       "variants":  [
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-1-480.jpg",
+                                                            "width":  480,
+                                                            "height":  340
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-1-960.jpg",
+                                                            "width":  960,
+                                                            "height":  679
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-1-1600.jpg",
+                                                            "width":  1600,
+                                                            "height":  1132
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-1-1754.jpg",
+                                                            "width":  1754,
+                                                            "height":  1241
+                                                        }
+                                                    ]
+                                   },
+                                   {
+                                       "source":  "WEB_DESIGN/WORKS/PRODUCT/Aldap/renders/3_2.png",
+                                       "hash":  "B1C1FB7758C5EA3DBD5ABED0E4EC8D184C9C8ECFE56374B17C4D78ED2F0D91C4",
+                                       "group":  "aldap",
+                                       "row":  3,
+                                       "position":  2,
+                                       "variants":  [
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-2-480.jpg",
+                                                            "width":  480,
+                                                            "height":  340
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-2-960.jpg",
+                                                            "width":  960,
+                                                            "height":  679
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-2-1600.jpg",
+                                                            "width":  1600,
+                                                            "height":  1132
+                                                        },
+                                                        {
+                                                            "src":  "assets/images/harmony/aldap-3-2-1754.jpg",
+                                                            "width":  1754,
+                                                            "height":  1241
+                                                        }
+                                                    ]
+                                   }
+                               ]
+                },
+    "ixa":  {
+                "cover":  {
+                              "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/PORTADA ISABEL/montaje.9-01.png",
+                              "hash":  "1DBA5A3AB97563CFB4FA6CC87160C40EF739ECF324A1A49E93AA5F5E120F20BB",
+                              "quality":  95,
+                              "variants":  [
+                                               {
+                                                   "src":  "assets/images/ixa/cover-480.jpg",
+                                                   "width":  480,
+                                                   "height":  271
+                                               },
+                                               {
+                                                   "src":  "assets/images/ixa/cover-960.jpg",
+                                                   "width":  960,
+                                                   "height":  542
+                                               },
+                                               {
+                                                   "src":  "assets/images/ixa/cover-1600.jpg",
+                                                   "width":  1600,
+                                                   "height":  904
+                                               },
+                                               {
+                                                   "src":  "assets/images/ixa/cover-2400.jpg",
+                                                   "width":  2400,
+                                                   "height":  1355
+                                               }
+                                           ]
+                          },
+                "images":  [
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/1_1.png",
+                                   "hash":  "08534C0917BB9B77CFAA74A42669C953AFA0375645440EA3E0337D88CFBE3625",
+                                   "group":  "main",
+                                   "row":  1,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  539
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  898
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-1-1920.jpg",
+                                                        "width":  1920,
+                                                        "height":  1078
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/1_2.png",
+                                   "hash":  "04F180B2BFDA995B38DC8FAFEB2306A18A74493A45203546C6D91AA56DC94F58",
+                                   "group":  "main",
+                                   "row":  1,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  539
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  898
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-2-1920.jpg",
+                                                        "width":  1920,
+                                                        "height":  1078
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/1_3.png",
+                                   "hash":  "B21D0276A7640BCA70B471873DD938242F759B5EFB5369F577B21781B76F4DE5",
+                                   "group":  "main",
+                                   "row":  1,
+                                   "position":  3,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-3-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-3-960.jpg",
+                                                        "width":  960,
+                                                        "height":  539
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-3-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  898
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-1-3-1920.jpg",
+                                                        "width":  1920,
+                                                        "height":  1078
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/2.png",
+                                   "hash":  "E162091A0EFD48E6717EFA584F06A3A348DEECB1C881AB439B2E92ED96413CB1",
+                                   "group":  "main",
+                                   "row":  2,
+                                   "position":  0,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-2-0-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-2-0-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-2-0-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-2-0-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/3_1.png",
+                                   "hash":  "D4D557EF05B1E1958B64477154E731AEC5590A750DB2EA2C6AB5ECFFAAFD9E60",
+                                   "group":  "main",
+                                   "row":  3,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  480
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  960
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  1600
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-1-1875.jpg",
+                                                        "width":  1875,
+                                                        "height":  1875
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/3_2.png",
+                                   "hash":  "BF49E1B0A2D9880AF5234ABFAA372E3E349F31AD91E012033191288165B2EDA4",
+                                   "group":  "main",
+                                   "row":  3,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  339
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  679
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  1131
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1697
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/3_3.png",
+                                   "hash":  "9DE116C72728D10C87D1455ED09A46E3C2747A112F723CAD200CBD9B95D08113",
+                                   "group":  "main",
+                                   "row":  3,
+                                   "position":  3,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-3-480.jpg",
+                                                        "width":  480,
+                                                        "height":  360
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-3-960.jpg",
+                                                        "width":  960,
+                                                        "height":  720
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-3-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  1200
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-3-3-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1800
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/4.jpg",
+                                   "hash":  "670ECEE55385B0A1016BF5D874F2224325FB3E271E36167B6D21642C62148286",
+                                   "group":  "main",
+                                   "row":  4,
+                                   "position":  0,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-4-0-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-4-0-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-4-0-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-4-0-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/5_1.png",
+                                   "hash":  "7B5E2F21DFB8ACC8A2E7FB8DE59ABCCE1C0E758E438DA00207B3F31431058EF5",
+                                   "group":  "main",
+                                   "row":  5,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-1-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/5_2.png",
+                                   "hash":  "C6A4375A11AC1B7896D8582165EA4549787947C1F2E07FBCD2E979C588DDD05E",
+                                   "group":  "main",
+                                   "row":  5,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  480
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  960
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  1600
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-5-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  2400
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/6_1.png",
+                                   "hash":  "119C935F4E644CA0D2E0A84D56A9F8ECB7165AE9316C9E81533FBB17B1D82092",
+                                   "group":  "main",
+                                   "row":  6,
+                                   "position":  1,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-1-480.jpg",
+                                                        "width":  480,
+                                                        "height":  480
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-1-960.jpg",
+                                                        "width":  960,
+                                                        "height":  960
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-1-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  1600
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-1-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  2400
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/6_2.jpg",
+                                   "hash":  "3F9D961277FF4A8C3C2346C3400A0B66D093A4B3734B19E65BB69F0442913C52",
+                                   "group":  "main",
+                                   "row":  6,
+                                   "position":  2,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-2-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-2-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-2-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-6-2-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                               {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Ixa/RENDERS ISABEL/7.jpg",
+                                   "hash":  "3E8A762E2FBF2E476B14E2829C811E98858E98EE66E59146F045A4F599DB438F",
+                                   "group":  "main",
+                                   "row":  7,
+                                   "position":  0,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/ixa/main-7-0-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-7-0-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-7-0-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/ixa/main-7-0-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               }
+                           ]
+            },
+    "auka":  {
+                 "cover":  {
+                               "source":  "WEB_DESIGN/WORKS/PACKAGING/Auka/PORTADA IBILI/contexto botellas.png",
+                               "hash":  "8F0F0A2B999D7A6A1FADC09498A3FF6600F6DF620A0CACCEE8F7FDDA9E4476E1",
+                               "quality":  95,
+                               "variants":  [
+                                                {
+                                                    "src":  "assets/images/auka/cover-480.jpg",
+                                                    "width":  480,
+                                                    "height":  270
+                                                },
+                                                {
+                                                    "src":  "assets/images/auka/cover-960.jpg",
+                                                    "width":  960,
+                                                    "height":  540
+                                                },
+                                                {
+                                                    "src":  "assets/images/auka/cover-1280.jpg",
+                                                    "width":  1280,
+                                                    "height":  720
+                                                }
+                                            ]
+                           },
+                 "images":  [
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PACKAGING/Auka/RENDERS IBILI/1_1.png",
+                                    "hash":  "8D27B7E46868C224E2E4CD70CEE56ED64C11C0F8805D3F51D9028E3831A55C99",
+                                    "group":  "main",
+                                    "row":  1,
+                                    "position":  1,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-1-480.jpg",
+                                                         "width":  480,
+                                                         "height":  338
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-1-960.jpg",
+                                                         "width":  960,
+                                                         "height":  676
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-1-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  1127
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-1-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  1690
+                                                     }
+                                                 ]
+                                },
+                                {
+                                    "source":  "WEB_DESIGN/WORKS/PACKAGING/Auka/RENDERS IBILI/1_2.png",
+                                    "hash":  "4CAF896D1FEA10A2653B611E538A771BAC41DA1CD29649C1137C7203F623E327",
+                                    "group":  "main",
+                                    "row":  1,
+                                    "position":  2,
+                                    "variants":  [
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-2-480.jpg",
+                                                         "width":  480,
+                                                         "height":  157
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-2-960.jpg",
+                                                         "width":  960,
+                                                         "height":  315
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-2-1600.jpg",
+                                                         "width":  1600,
+                                                         "height":  524
+                                                     },
+                                                     {
+                                                         "src":  "assets/images/auka/main-1-2-2400.jpg",
+                                                         "width":  2400,
+                                                         "height":  787
+                                                     }
+                                                 ]
+                                }
+                            ]
+             },
+    "sandalum":  {
+                     "cover":  {
+                                   "source":  "WEB_DESIGN/WORKS/PACKAGING/Sandalum/PORTADA SANDALUM/sandalo-01.png",
+                                   "hash":  "091F81F7546DBF8DECE4C41B48DC41D0EB20BF3749025AEBD9717B75E9B8415E",
+                                   "quality":  95,
+                                   "variants":  [
+                                                    {
+                                                        "src":  "assets/images/sandalum/cover-480.jpg",
+                                                        "width":  480,
+                                                        "height":  270
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/sandalum/cover-960.jpg",
+                                                        "width":  960,
+                                                        "height":  540
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/sandalum/cover-1600.jpg",
+                                                        "width":  1600,
+                                                        "height":  900
+                                                    },
+                                                    {
+                                                        "src":  "assets/images/sandalum/cover-2400.jpg",
+                                                        "width":  2400,
+                                                        "height":  1350
+                                                    }
+                                                ]
+                               },
+                     "images":  [
+                                    {
+                                        "source":  "WEB_DESIGN/WORKS/PACKAGING/Sandalum/RENDERS SANDALUM/1_1.png",
+                                        "hash":  "11BF67ABF4024B79431A9C4381488B785ACB46DEC70F4B9D396D27696818A53D",
+                                        "group":  "main",
+                                        "row":  1,
+                                        "position":  1,
+                                        "variants":  [
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-1-480.jpg",
+                                                             "width":  480,
+                                                             "height":  678
+                                                         },
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-1-960.jpg",
+                                                             "width":  960,
+                                                             "height":  1357
+                                                         },
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-1-1241.jpg",
+                                                             "width":  1241,
+                                                             "height":  1754
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "source":  "WEB_DESIGN/WORKS/PACKAGING/Sandalum/RENDERS SANDALUM/1_2.png",
+                                        "hash":  "091F81F7546DBF8DECE4C41B48DC41D0EB20BF3749025AEBD9717B75E9B8415E",
+                                        "group":  "main",
+                                        "row":  1,
+                                        "position":  2,
+                                        "variants":  [
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-2-480.jpg",
+                                                             "width":  480,
+                                                             "height":  270
+                                                         },
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-2-960.jpg",
+                                                             "width":  960,
+                                                             "height":  540
+                                                         },
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-2-1600.jpg",
+                                                             "width":  1600,
+                                                             "height":  900
+                                                         },
+                                                         {
+                                                             "src":  "assets/images/sandalum/main-1-2-2400.jpg",
+                                                             "width":  2400,
+                                                             "height":  1350
+                                                         }
+                                                     ]
+                                    }
+                                ]
+                 },
+    "sweatshirt-design":  {
+                              "cover":  {
+                                            "source":  "WEB_DESIGN/WORKS/GRAPHIC DESIGN/Sweatshirt design/PORTADA SUDADERA/Barrak png.png",
+                                            "hash":  "7E4C35E7DB9253E0BB339D45FF3A15001446F14A44F8482BC9018E8D032EDF38",
+                                            "quality":  95,
+                                            "variants":  [
+                                                             {
+                                                                 "src":  "assets/images/sweatshirt-design/cover-480.jpg",
+                                                                 "width":  480,
+                                                                 "height":  339
+                                                             },
+                                                             {
+                                                                 "src":  "assets/images/sweatshirt-design/cover-960.jpg",
+                                                                 "width":  960,
+                                                                 "height":  679
+                                                             },
+                                                             {
+                                                                 "src":  "assets/images/sweatshirt-design/cover-1600.jpg",
+                                                                 "width":  1600,
+                                                                 "height":  1131
+                                                             },
+                                                             {
+                                                                 "src":  "assets/images/sweatshirt-design/cover-2400.jpg",
+                                                                 "width":  2400,
+                                                                 "height":  1697
+                                                             }
+                                                         ]
+                                        },
+                              "images":  [
+                                             {
+                                                 "source":  "WEB_DESIGN/WORKS/GRAPHIC DESIGN/Sweatshirt design/RENDERS SUDADERA/1_1.png",
+                                                 "hash":  "62B70215052C943A14CD502D05B0A1FFC2C0D0AF3D86AA2C56A5BF2F73AF7FAF",
+                                                 "group":  "main",
+                                                 "row":  1,
+                                                 "position":  1,
+                                                 "variants":  [
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-1-480.jpg",
+                                                                      "width":  480,
+                                                                      "height":  679
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-1-960.jpg",
+                                                                      "width":  960,
+                                                                      "height":  1358
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-1-1600.jpg",
+                                                                      "width":  1600,
+                                                                      "height":  2263
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-1-2400.jpg",
+                                                                      "width":  2400,
+                                                                      "height":  3395
+                                                                  }
+                                                              ]
+                                             },
+                                             {
+                                                 "source":  "WEB_DESIGN/WORKS/GRAPHIC DESIGN/Sweatshirt design/RENDERS SUDADERA/1_2.png",
+                                                 "hash":  "8A1F66D55C9C5B8901B139611E22B087CA68A6C060858608994A370AFBE45D53",
+                                                 "group":  "main",
+                                                 "row":  1,
+                                                 "position":  2,
+                                                 "variants":  [
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-2-480.jpg",
+                                                                      "width":  480,
+                                                                      "height":  679
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-2-960.jpg",
+                                                                      "width":  960,
+                                                                      "height":  1358
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-2-1600.jpg",
+                                                                      "width":  1600,
+                                                                      "height":  2263
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-2-2400.jpg",
+                                                                      "width":  2400,
+                                                                      "height":  3395
+                                                                  }
+                                                              ]
+                                             },
+                                             {
+                                                 "source":  "WEB_DESIGN/WORKS/GRAPHIC DESIGN/Sweatshirt design/RENDERS SUDADERA/1_3.png",
+                                                 "hash":  "8B50AC5D929392B588CE0E0003021F671DBB0ABD1152F32786217CD0F87D3F1F",
+                                                 "group":  "main",
+                                                 "row":  1,
+                                                 "position":  3,
+                                                 "variants":  [
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-3-480.jpg",
+                                                                      "width":  480,
+                                                                      "height":  679
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-3-960.jpg",
+                                                                      "width":  960,
+                                                                      "height":  1358
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-3-1600.jpg",
+                                                                      "width":  1600,
+                                                                      "height":  2263
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-3-2400.jpg",
+                                                                      "width":  2400,
+                                                                      "height":  3395
+                                                                  }
+                                                              ]
+                                             },
+                                             {
+                                                 "source":  "WEB_DESIGN/WORKS/GRAPHIC DESIGN/Sweatshirt design/RENDERS SUDADERA/1_4.png",
+                                                 "hash":  "EB9A12332DAFB95636C1C24EB3A636828B9369F75697A3CB2B10A6D4D089C95E",
+                                                 "group":  "main",
+                                                 "row":  1,
+                                                 "position":  4,
+                                                 "variants":  [
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-4-480.jpg",
+                                                                      "width":  480,
+                                                                      "height":  679
+                                                                  },
+                                                                  {
+                                                                      "src":  "assets/images/sweatshirt-design/main-1-4-550.jpg",
+                                                                      "width":  550,
+                                                                      "height":  778
+                                                                  }
+                                                              ]
+                                             }
+                                         ]
+                          },
+    "boisbuchet":  {
+                       "cover":  {
+                                     "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/PORTADA/Boisbuchet_EASD_26-53.jpg",
+                                     "hash":  "D996B96DE29112C72C57B4D12783E73551792CC5FC6CBA4676852899D500DAB1",
+                                     "quality":  95,
+                                     "variants":  [
+                                                      {
+                                                          "src":  "assets/images/boisbuchet/cover-480.jpg",
+                                                          "width":  480,
+                                                          "height":  320
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/boisbuchet/cover-960.jpg",
+                                                          "width":  960,
+                                                          "height":  640
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/boisbuchet/cover-1600.jpg",
+                                                          "width":  1600,
+                                                          "height":  1067
+                                                      },
+                                                      {
+                                                          "src":  "assets/images/boisbuchet/cover-2400.jpg",
+                                                          "width":  2400,
+                                                          "height":  1600
+                                                      }
+                                                  ]
+                                 },
+                       "images":  [
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/1.jpg",
+                                          "hash":  "CF73D165185A9C3314DDFFC4F7CF757656F74B39A150ED86C6F5074B5ECA9BDF",
+                                          "group":  "main",
+                                          "row":  1,
+                                          "position":  0,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-0-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-0-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-0-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-0-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/1_1.jpg",
+                                          "hash":  "6BD1C833500CD95ABCEA682B22AE9E3E252F1C47922E74074991FD6D1D5196ED",
+                                          "group":  "main",
+                                          "row":  1,
+                                          "position":  1,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-1-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-1-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-1-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-1-1-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/2.jpg",
+                                          "hash":  "3E04E99513B26CDD5AF3844ABC736064848CE5FB728883930976630E3DFBD7C5",
+                                          "group":  "main",
+                                          "row":  2,
+                                          "position":  0,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-0-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-0-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-0-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-0-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/2_2.jpg",
+                                          "hash":  "FE5556A748274B5CC54FBC865535DABB75C3D6D5BE58F70A1B76691F7658534E",
+                                          "group":  "main",
+                                          "row":  2,
+                                          "position":  2,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-2-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-2-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-2-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-2-2-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/3_1.jpg",
+                                          "hash":  "1C7D0E005F3F8422838A77511DA9FD8633BC28E16DEA9EC8B8B2308A9B0116D4",
+                                          "group":  "main",
+                                          "row":  3,
+                                          "position":  1,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-1-480.jpg",
+                                                               "width":  480,
+                                                               "height":  720
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-1-960.jpg",
+                                                               "width":  960,
+                                                               "height":  1440
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-1-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  2400
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-1-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  3600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/3_2.jpg",
+                                          "hash":  "9ED88A3A5A27BEBBE58157AA50A4F79F9D79548C834E2A7126294937395105AA",
+                                          "group":  "main",
+                                          "row":  3,
+                                          "position":  2,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-2-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-2-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-2-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-3-2-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/4_1.jpg",
+                                          "hash":  "CD296F96A903B0197FCEBC81207EF4BC060C1D447F225208A720B207D3AFAB05",
+                                          "group":  "main",
+                                          "row":  4,
+                                          "position":  1,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-1-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-1-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-1-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-1-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      },
+                                      {
+                                          "source":  "WEB_DESIGN/WORKS/OTHERS/BOISBUCHET/IMAGEN/4_2.jpg",
+                                          "hash":  "0164ECD670CA3F5DF0A584DB77DEDDA29322AF7963FBE76ACAE941D73AF8F764",
+                                          "group":  "main",
+                                          "row":  4,
+                                          "position":  2,
+                                          "variants":  [
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-2-480.jpg",
+                                                               "width":  480,
+                                                               "height":  320
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-2-960.jpg",
+                                                               "width":  960,
+                                                               "height":  640
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-2-1600.jpg",
+                                                               "width":  1600,
+                                                               "height":  1067
+                                                           },
+                                                           {
+                                                               "src":  "assets/images/boisbuchet/main-4-2-2400.jpg",
+                                                               "width":  2400,
+                                                               "height":  1600
+                                                           }
+                                                       ]
+                                      }
+                                  ]
+                   }
+}

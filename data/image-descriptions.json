@@ -1,0 +1,362 @@
+{
+    "dilin":  {
+                  "cover":  [
+                                "Balancines blancos frente a ventanales y vegetación",
+                                "White rocking chairs beside windows and greenery"
+                            ],
+                  "main:1:0":  [
+                                   "Cinco acabados de color de la estructura tubular",
+                                   "Five colour finishes for the tubular frame"
+                               ],
+                  "main:2:1":  [
+                                   "Persona sentada en el balancín en una terraza",
+                                   "A person sitting in the rocking chair on a terrace"
+                               ],
+                  "main:2:2":  [
+                                   "Vista aérea del balancín en una terraza",
+                                   "Overhead view of the rocking chair on a terrace"
+                               ],
+                  "main:3:1":  [
+                                   "Balancín rojo en una azotea",
+                                   "Red rocking chair on a rooftop"
+                               ],
+                  "main:3:2":  [
+                                   "Detalle de las varillas del asiento y la estructura",
+                                   "Detail of the seat rods and frame"
+                               ],
+                  "main:4:1":  [
+                                   "Vista frontal del balancín blanco junto a plantas",
+                                   "Front view of the white rocking chair beside plants"
+                               ],
+                  "main:4:2":  [
+                                   "Vista lateral del balancín blanco",
+                                   "Side view of the white rocking chair"
+                               ]
+              },
+    "dessau":  {
+                   "cover":  [
+                                 "Sofá modular de interior con base de madera en un salón",
+                                 "Indoor modular sofa with a wooden base in a living room"
+                             ],
+                   "indoor:4:0":  [
+                                      "Vista superior de diferentes composiciones modulares",
+                                      "Overhead view of different modular arrangements"
+                                  ],
+                   "indoor:5:1":  [
+                                      "Sillón y módulo auxiliar en un salón",
+                                      "Armchair and auxiliary module in a living room"
+                                  ],
+                   "indoor:5:2":  [
+                                      "Detalle de la base curva de madera y el tapizado",
+                                      "Detail of the curved wooden base and upholstery"
+                                  ],
+                   "indoor:6:1":  [
+                                      "Módulo individual con respaldo y base de madera",
+                                      "Single module with backrest and wooden base"
+                                  ],
+                   "indoor:6:2":  [
+                                      "Vista posterior del módulo de interior",
+                                      "Rear view of the indoor module"
+                                  ],
+                   "outdoor:1:0":  [
+                                       "Sofá modular bajo los árboles",
+                                       "Modular sofa beneath trees"
+                                   ],
+                   "outdoor:2:1":  [
+                                       "Sofá y módulo auxiliar junto a un muro de piedra",
+                                       "Sofa and auxiliary module beside a stone wall"
+                                   ],
+                   "outdoor:2:2":  [
+                                       "Detalle del apoyo tubular de aluminio",
+                                       "Detail of the tubular aluminium support"
+                                   ],
+                   "outdoor:3:0":  [
+                                       "Persona sentada en el sofá de jardín",
+                                       "A person sitting on the garden sofa"
+                                   ],
+                   "outdoor:4:2":  [
+                                       "Vista posterior del módulo individual de exterior",
+                                       "Rear view of the single outdoor module"
+                                   ],
+                   "outdoor:5:1":  [
+                                       "Composición de dos módulos de exterior",
+                                       "Two-module outdoor arrangement"
+                                   ],
+                   "outdoor:5:2":  [
+                                       "Composición de sofá de tres plazas",
+                                       "Three-seat sofa arrangement"
+                                   ],
+                   "indoor:1:1":  [
+                                      "Composición de interior en un salón con vigas de madera",
+                                      "Indoor seating arrangement in a room with timber beams"
+                                  ],
+                   "indoor:1:2":  [
+                                      "Módulo bajo en un interior iluminado por el sol",
+                                      "Low module in a sunlit interior"
+                                  ],
+                   "outdoor:4:1":  [
+                                       "Vista frontal del módulo individual de exterior",
+                                       "Front view of the single outdoor module"
+                                   ],
+                   "outdoor:6:0":  [
+                                       "Composición modular en un patio con piscina",
+                                       "Modular arrangement in a courtyard with a pool"
+                                   ]
+               },
+    "zizi":  {
+                 "cover":  [
+                               "Lámpara amarilla encendida en una estantería azul",
+                               "Illuminated yellow lamp on a blue shelf"
+                           ],
+                 "main:1:1":  [
+                                  "Lámpara amarilla encendida sobre fondo claro",
+                                  "Illuminated yellow lamp against a light background"
+                              ],
+                 "main:1:2":  [
+                                  "Lámpara roja en una mesilla de dormitorio",
+                                  "Red lamp on a bedside table"
+                              ],
+                 "main:2:1":  [
+                                  "Lámpara naranja de perfil con cable e interruptor sobre fondo claro",
+                                  "Orange lamp in profile with cable and switch against a light background"
+                              ],
+                 "main:2:2":  [
+                                  "Lámpara amarilla sobre una mesa junto a una pared alicatada",
+                                  "Yellow lamp on a table beside a tiled wall"
+                              ],
+                 "main:3:1":  [
+                                  "Variantes de color alineadas en un espacio rosa",
+                                  "Colour variants lined up in a pink space"
+                              ],
+                 "main:3:2":  [
+                                  "Perfil de la lámpara roja y sus bloques articulados",
+                                  "Profile of the red lamp and its articulated blocks"
+                              ],
+                 "main:3:3":  [
+                                  "Lámpara encendida en una estantería azul de noche",
+                                  "Illuminated lamp on a blue shelf at night"
+                              ]
+             },
+    "mio":  {
+                "cover":  [
+                              "Cuatro recipientes infantiles apilados con asas de silicona de colores",
+                              "Four stacked children’s containers with coloured silicone handles"
+                          ],
+                "main:1:1":  [
+                                 "Recipiente amarillo con tapa auxiliar y cuchara separadas",
+                                 "Yellow container with its auxiliary lid and spoon alongside"
+                             ],
+                "main:1:2":  [
+                                 "Detalle del asa, la funda amarilla y el vidrio transparente",
+                                 "Detail of the handle, yellow sleeve and transparent glass"
+                             ],
+                "main:3:0":  [
+                                 "Cuatro recipientes con fundas amarilla, verde, naranja y roja",
+                                 "Four containers with yellow, green, orange and red sleeves"
+                             ],
+                "main:4:1":  [
+                                 "Tarro de alimento con cierre de aluminio impreso",
+                                 "Food jar with a printed aluminium seal"
+                             ],
+                "main:4:2":  [
+                                 "Cuatro tarros con etiquetas de distintos sabores",
+                                 "Four jars labelled for different food varieties"
+                             ],
+                "main:5:1":  [
+                                 "Caja abierta con tarros, recipiente y cuchara",
+                                 "Open box containing jars, a bowl and a spoon"
+                             ],
+                "main:5:2":  [
+                                 "Caja amarilla cerrada con identidad MiO",
+                                 "Closed yellow box with MiO branding"
+                             ],
+                "main:6:1":  [
+                                 "Recipiente amarillo abierto acompañado de uvas",
+                                 "Open yellow container with grapes alongside"
+                             ],
+                "main:6:2":  [
+                                 "Cuatro recipientes alineados con sus tapas auxiliares",
+                                 "Four containers in a row with their auxiliary lids"
+                             ],
+                "main:7:0":  [
+                                 "Tarros apilados y recipiente infantil junto a fruta",
+                                 "Stacked jars and a child’s bowl beside fruit"
+                             ]
+            },
+    "harmony":  {
+                    "cover":  [
+                                  "Cerámica verde en una terraza con vegetación",
+                                  "Green ceramics on a terrace with plants"
+                              ],
+                    "aldap:1:1":  [
+                                      "Pieza cerámica blanca con relieve en pendiente",
+                                      "White ceramic tile with a sloping relief"
+                                  ],
+                    "aldap:1:2":  [
+                                      "Composición de azulejos amarillos con relieves",
+                                      "Arrangement of yellow tiles with reliefs"
+                                  ],
+                    "aldap:2:1":  [
+                                      "Piezas Aldap en cuatro acabados de color",
+                                      "Aldap tiles in four colour finishes"
+                                  ],
+                    "aldap:2:2":  [
+                                      "Revestimiento rojizo en una sala con bancos",
+                                      "Red wall covering in a room with benches"
+                                  ],
+                    "aldap:3:1":  [
+                                      "Muro de cerámica amarilla junto a una tumbona",
+                                      "Yellow ceramic wall beside a lounge chair"
+                                  ],
+                    "aldap:3:2":  [
+                                      "Bocetos de la geometría y las combinaciones de Aldap",
+                                      "Sketches of Aldap geometry and combinations"
+                                  ]
+                },
+    "ixa":  {
+                "cover":  [
+                              "Cinco envases Isabel con tapas y gráficas de colores",
+                              "Five Isabel containers with colourful lids and graphics"
+                          ],
+                "main:1:1":  [
+                                 "Envase verde con tapa amarilla en perspectiva",
+                                 "Green container with a yellow lid in perspective"
+                             ],
+                "main:1:2":  [
+                                 "Vista superior de la tapa y la etiqueta verde",
+                                 "Top view of the lid and green label"
+                             ],
+                "main:1:3":  [
+                                 "Perfil del envase reutilizable verde",
+                                 "Side view of the green reusable container"
+                             ],
+                "main:2:0":  [
+                                 "Gama de cinco envases vista de frente",
+                                 "Front view of the five-container range"
+                             ],
+                "main:3:1":  [
+                                 "Identidad Isabel e ilustraciones de alimentos en rosa",
+                                 "Isabel identity and pink food illustrations"
+                             ],
+                "main:3:2":  [
+                                 "Patrón de ilustraciones de alimentos",
+                                 "Pattern of food illustrations"
+                             ],
+                "main:3:3":  [
+                                 "Sistema gráfico y distribución de colores",
+                                 "Graphic system and colour distribution"
+                             ],
+                "main:4:0":  [
+                                 "Cinco envases alineados en diagonal",
+                                 "Five containers arranged diagonally"
+                             ],
+                "main:5:1":  [
+                                 "Envases de colores apilados",
+                                 "Stacked colourful containers"
+                             ],
+                "main:5:2":  [
+                                 "Composiciones gráficas de las tapas",
+                                 "Graphic compositions for the lids"
+                             ],
+                "main:6:1":  [
+                                 "Envase verde cerrado con su tapa reutilizable",
+                                 "Closed green container with its reusable lid"
+                             ],
+                "main:6:2":  [
+                                 "Detalle de envases abiertos y tapas de silicona",
+                                 "Detail of open containers and silicone lids"
+                             ],
+                "main:7:0":  [
+                                 "Composición de envases apilados y una tapa separada",
+                                 "Arrangement of stacked containers with a lid alongside"
+                             ]
+            },
+    "auka":  {
+                 "cover":  [
+                               "Botella y termo ilustrados en una estantería infantil",
+                               "Illustrated bottle and food flask on a children’s shelf"
+                           ],
+                 "main:1:1":  [
+                                  "Botella y termo infantiles con ilustraciones marinas",
+                                  "Children’s bottle and food flask with marine illustrations"
+                              ],
+                 "main:1:2":  [
+                                  "Ilustración panorámica de peces, algas y corrientes",
+                                  "Panoramic illustration of fish, seaweed and currents"
+                              ]
+             },
+    "sandalum":  {
+                     "cover":  [
+                                   "Caja de aceite de sándalo con ilustración botánica",
+                                   "Sandalwood oil box with a botanical illustration"
+                               ],
+                     "main:1:1":  [
+                                      "Dibujo botánico de hojas y flores de sándalo",
+                                      "Botanical drawing of sandalwood leaves and flowers"
+                                  ],
+                     "main:1:2":  [
+                                      "Packaging de sándalo con motivos botánicos y sello rojo",
+                                      "Sandalwood packaging with botanical motifs and a red seal"
+                                  ]
+                 },
+    "sweatshirt-design":  {
+                              "cover":  [
+                                            "Composición de bloques negros con siluetas deportivas",
+                                            "Black block composition with sporting silhouettes"
+                                        ],
+                              "main:1:1":  [
+                                               "Sudadera azul con composición deportiva blanca",
+                                               "Blue sweatshirt with a white sporting composition"
+                                           ],
+                              "main:1:2":  [
+                                               "Sudadera azul con un motivo gráfico blanco abstracto",
+                                               "Blue sweatshirt with an abstract white graphic"
+                                           ],
+                              "main:1:3":  [
+                                               "Sudadera azul con ilustración lineal en el pecho",
+                                               "Blue sweatshirt with a line illustration on the chest"
+                                           ],
+                              "main:1:4":  [
+                                               "Sudadera azul con diseño de barras verticales",
+                                               "Blue sweatshirt with a vertical bar design"
+                                           ]
+                          },
+    "boisbuchet":  {
+                       "cover":  [
+                                     "Jardín flotante iluminado en el lago al anochecer",
+                                     "Illuminated floating garden on the lake at dusk"
+                                 ],
+                       "main:1:0":  [
+                                        "Lámparas encendidas entre plantas durante la noche",
+                                        "Glowing lamps among plants at night"
+                                    ],
+                       "main:1:1":  [
+                                        "Instalación vegetal flotante reflejada en el lago",
+                                        "Floating planted installation reflected in the lake"
+                                    ],
+                       "main:2:0":  [
+                                        "Estructuras vegetales y lámparas de hojas de maíz sobre el agua",
+                                        "Planted structures and corn-husk lamps on the water"
+                                    ],
+                       "main:2:2":  [
+                                        "Vista del sistema flotante a nivel del agua frente al bosque",
+                                        "Water-level view of the floating system against the forest"
+                                    ],
+                       "main:3:1":  [
+                                        "Reflejos de las lámparas flotantes iluminadas al anochecer",
+                                        "Reflections of the illuminated floating lamps at dusk"
+                                    ],
+                       "main:3:2":  [
+                                        "Participante colocando elementos de la instalación desde el agua",
+                                        "A participant arranging installation elements from the water"
+                                    ],
+                       "main:4:1":  [
+                                        "Detalle de las plataformas vegetales flotantes y sus reflejos",
+                                        "Detail of the floating planted platforms and their reflections"
+                                    ],
+                       "main:4:2":  [
+                                        "Trabajo colectivo sobre la instalación en el lago",
+                                        "Collective work on the installation in the lake"
+                                    ]
+                   }
+}

@@ -1,332 +1,319 @@
 [
   {
+    "slug": "dilin",
+    "title": "Dilin",
+    "category": "Product Design",
+    "year": "2026",
+    "featured": true,
+    "subtitle": {
+      "en": "Rocking chair for Viccarbe",
+      "es": "Balancín para Viccarbe"
+    },
+    "shortDescription": {
+      "en": "A contemporary rocking chair designed for contract spaces, introducing gentle movement into environments usually defined by static furniture.",
+      "es": "Un balancín contemporáneo para espacios contract que introduce un movimiento suave en entornos habitualmente definidos por mobiliario estático."
+    },
+    "description": {
+      "en": [
+        "Dilin is a contemporary rocking chair designed for offices, airports, hotel terraces and contract spaces where furniture is often rigid, formal and static. The project introduces a soft and controlled rocking motion as a simple gesture that brings dynamism, comfort and a more active relationship between user and space.",
+        "The design is built from a continuous tubular structure that draws the chair as a single flowing line. This gesture gives the piece a sense of lightness, balance and visual continuity, while also expressing the movement that defines it. Its organic and enveloping seat gently embraces the body, creating a comfortable and approachable object.",
+        "Dilin is conceived as an iconic and distinctive piece for Viccarbe: a chair that not only fulfils a function, but also becomes a visual point of attraction within contemporary contract environments."
+      ],
+      "es": [
+        "Dilin es un balancín contemporáneo diseñado para oficinas, aeropuertos, terrazas de hotel y espacios contract donde el mobiliario suele ser rígido, formal y estático. El proyecto introduce un balanceo suave y controlado como un gesto sencillo que aporta dinamismo, confort y una relación más activa entre usuario y espacio.",
+        "El diseño se construye a partir de una estructura tubular continua que dibuja la silla como una única línea fluida. Este gesto aporta ligereza, equilibrio y continuidad visual, al mismo tiempo que expresa el propio movimiento que define la pieza. Su asiento orgánico y envolvente abraza suavemente el cuerpo, creando un objeto cómodo y cercano.",
+        "Dilin se concibe como una pieza icónica y diferenciadora para Viccarbe: una silla que no solo cumple una función, sino que también se convierte en un punto de atracción visual dentro de entornos contract contemporáneos."
+      ]
+    },
+    "groups": [
+      "main"
+    ],
+    "order": 1
+  },
+  {
     "slug": "zizi",
     "title": "Zizi",
-    "subtitle": "3D printing lamp design",
     "category": "Product Design",
     "year": "2025",
-    "cover": "assets/images/zizi/cover.png",
-    "shortDescription": "A multipositional table lamp inspired by Pop Art, designed from four quarter-circle geometric blocks.",
-    "description": "Zizi is a multipositional table lamp inspired by the Pop Art movement. The object is composed of four quarter-circle geometric blocks, giving it a graphic and sculptural presence. It responds to the idea of a lamp as both a functional object and an interactive piece: the light source can rotate to direct the beam, while the neck articulation allows the silhouette to change into different positions. The design uses vivid colors, PETG components and an exposed cable to reinforce its playful identity. The result is a compact, adaptable lamp that invites interaction and becomes a focal point in the space.",
     "featured": true,
-    "gallery": [
-      "assets/images/zizi/01.png",
-      "assets/images/zizi/02.png",
-      "assets/images/zizi/03.png",
-      "assets/images/zizi/04.png",
-      "assets/images/zizi/05.png",
-      "assets/images/zizi/06.png",
-      "assets/images/zizi/07.png"
+    "subtitle": {
+      "en": "3D printed lamp design",
+      "es": "Diseño de lámpara impresa en 3D"
+    },
+    "shortDescription": {
+      "en": "A multi-position table lamp inspired by Pop Art, designed as a playful and sculptural lighting object.",
+      "es": "Una lámpara de mesa multiposicional inspirada en el Pop Art, concebida como un objeto lumínico lúdico y escultórico."
+    },
+    "description": {
+      "en": [
+        "Zizi is a 3D printed table lamp inspired by the Pop Art movement. It is composed of four quarter-circle geometric blocks that create a strong graphic and sculptural presence. Its vivid colours and bold silhouette turn the lamp into a playful focal point within the space.",
+        "The design includes two articulation points that allow the user to interact with the object. The upper light source can rotate to direct the light, while the neck of the lamp can also move, transforming the silhouette and generating different positions from a single object.",
+        "Made in PETG and produced through 3D printing, Zizi combines strength, flexibility and durability, making it suitable for moving parts and press-fit assemblies. The electrical components are integrated into the body, while the visible cable becomes part of the product's decorative and functional identity."
+      ],
+      "es": [
+        "Zizi es una lámpara de mesa impresa en 3D e inspirada en el movimiento Pop Art. Está compuesta por cuatro bloques geométricos en forma de cuarto de círculo que generan una presencia gráfica y escultórica muy marcada. Sus colores vivos y su silueta rotunda convierten la lámpara en un punto focal lúdico dentro del espacio.",
+        "El diseño incorpora dos puntos de articulación que permiten al usuario interactuar con el objeto. La fuente de luz superior puede rotar para dirigir la iluminación, mientras que el cuello de la lámpara también puede moverse, transformando la silueta y generando distintas posiciones a partir de una única pieza.",
+        "Fabricada en PETG mediante impresión 3D, Zizi combina resistencia, flexibilidad y durabilidad, cualidades adecuadas para piezas móviles y ensamblajes a presión. Los componentes eléctricos se integran en el cuerpo de la lámpara, mientras que el cable visible forma parte de su identidad funcional y decorativa."
+      ]
+    },
+    "groups": [
+      "main"
     ],
-    "galleryRows": [
-      ["assets/images/zizi/01.png"],
-      ["assets/images/zizi/02.png"],
-      ["assets/images/zizi/03.png"],
-      ["assets/images/zizi/04.png"],
-      ["assets/images/zizi/05.png"],
-      ["assets/images/zizi/06.png"],
-      ["assets/images/zizi/07.png"]
-    ]
+    "order": 2
   },
   {
     "slug": "dessau",
     "title": "Dessau",
-    "subtitle": "Modular sofa proposal for Punt Mobles",
     "category": "Product Design",
     "year": "2026",
-    "cover": "assets/images/dessau/cover.png",
-    "shortDescription": "A modular sofa for home and contract spaces, adaptable to indoor and outdoor environments.",
-    "description": "Dessau explores a modular sofa system for Punt Mobles, designed for domestic and contract spaces. The project responds to the need for a rational, adaptable and timeless seating proposal that can work in both indoor and outdoor contexts. Its design language takes inspiration from Bauhaus geometry, the structural clarity of the Farnsworth House, the lightness of tubular metal furniture and the architectural gesture of the Bauhaus Archive. The system studies different module sizes, displaced configurations, bases, upholstery options and finishes. The result is a sober modular sofa with two visual families: an indoor version with a warmer wooden base and an outdoor version supported by a visible curved aluminium structure.",
     "featured": true,
-    "gallery": [
-      "assets/images/dessau/01.png",
-      "assets/images/dessau/02.png",
-      "assets/images/dessau/03.png",
-      "assets/images/dessau/04.png",
-      "assets/images/dessau/05.png",
-      "assets/images/dessau/06.png",
-      "assets/images/dessau/07.png",
-      "assets/images/dessau/08.png",
-      "assets/images/dessau/09.png",
-      "assets/images/dessau/10.png"
+    "subtitle": {
+      "en": "Modular sofa proposal for Punt Mobles",
+      "es": "Propuesta de sofá modular para Punt Mobles"
+    },
+    "shortDescription": {
+      "en": "A modular sofa for indoor and outdoor spaces, inspired by Bauhaus principles, rational architecture and essential geometry.",
+      "es": "Un sofá modular para espacios interiores y exteriores, inspirado en los principios de la Bauhaus, la arquitectura racional y la geometría esencial."
+    },
+    "description": {
+      "en": [
+        "Dessau is a modular sofa proposal for Punt Mobles, designed for both home and contract environments. The project takes the Bauhaus philosophy as a starting point, translating its essential geometry, structural clarity and timeless rationality into a flexible seating system.",
+        "The sofa is composed of soft, compact volumes that can be combined in different configurations. Its modular nature allows the piece to adapt to interiors, terraces and hospitality spaces, offering multiple layouts without losing formal coherence.",
+        "The outdoor version features a visible curved tubular aluminium base, inspired by the lightness and honesty of bent metal structures. The indoor version replaces this element with a curved wooden base, bringing warmth and a more architectural presence to the object.",
+        "Dessau seeks to be a rational, timeless and versatile sofa, aligned with the identity of Punt Mobles through balance, simplicity and material refinement."
+      ],
+      "es": [
+        "Dessau es una propuesta de sofá modular para Punt Mobles, diseñada para entornos de hogar y contract. El proyecto toma como punto de partida la filosofía Bauhaus, trasladando su geometría esencial, claridad estructural y racionalidad atemporal a un sistema de asiento flexible.",
+        "El sofá se compone de volúmenes suaves y compactos que pueden combinarse en distintas configuraciones. Su carácter modular permite adaptar la pieza a interiores, terrazas y espacios de hospitality, ofreciendo múltiples composiciones sin perder coherencia formal.",
+        "La versión outdoor incorpora una base tubular de aluminio curvado visible, inspirada en la ligereza y honestidad de las estructuras metálicas curvadas. La versión indoor sustituye este elemento por una base de madera curvada, aportando calidez y una presencia más arquitectónica al objeto.",
+        "Dessau busca ser un sofá racional, atemporal y versátil, alineado con la identidad de Punt Mobles a través del equilibrio, la sencillez y el cuidado material."
+      ]
+    },
+    "groups": [
+      "indoor",
+      "outdoor"
     ],
-    "galleryRows": [
-      ["assets/images/dessau/01.png"],
-      ["assets/images/dessau/02.png"],
-      ["assets/images/dessau/03.png"],
-      ["assets/images/dessau/04.png"],
-      ["assets/images/dessau/05.png"],
-      ["assets/images/dessau/06.png"],
-      ["assets/images/dessau/07.png"],
-      ["assets/images/dessau/08.png"],
-      ["assets/images/dessau/09.png"],
-      ["assets/images/dessau/10.png"]
-    ],
-    "imageSections": [
-      {
-        "label": "INDOOR",
-        "images": [
-          "assets/images/dessau/indoor-01.png",
-          "assets/images/dessau/indoor-02.png",
-          "assets/images/dessau/indoor-03.png",
-          "assets/images/dessau/indoor-04.png"
-        ],
-        "rows": [
-          ["assets/images/dessau/indoor-01.png"],
-          ["assets/images/dessau/indoor-02.png"],
-          ["assets/images/dessau/indoor-03.png"],
-          ["assets/images/dessau/indoor-04.png"]
-        ]
-      },
-      {
-        "label": "OUTDOOR",
-        "images": [
-          "assets/images/dessau/outdoor-01.png",
-          "assets/images/dessau/outdoor-02.png",
-          "assets/images/dessau/outdoor-03.png",
-          "assets/images/dessau/outdoor-04.png",
-          "assets/images/dessau/outdoor-05.png",
-          "assets/images/dessau/outdoor-06.png"
-        ],
-        "rows": [
-          ["assets/images/dessau/outdoor-01.png"],
-          ["assets/images/dessau/outdoor-02.png"],
-          ["assets/images/dessau/outdoor-03.png"],
-          ["assets/images/dessau/outdoor-04.png"],
-          ["assets/images/dessau/outdoor-05.png"],
-          ["assets/images/dessau/outdoor-06.png"]
-        ]
-      }
-    ]
+    "order": 3
   },
   {
-    "slug": "dilin",
-    "title": "Dilin",
-    "subtitle": "Rocking chair for Viccarbe",
+    "slug": "mio",
+    "title": "MiO",
     "category": "Product Design",
     "year": "2026",
-    "cover": "assets/images/dilin/cover.png",
-    "shortDescription": "A contemporary rocking seat that introduces subtle movement into contract spaces.",
-    "description": "Dilin is a contemporary rocking seat proposal for Viccarbe. The project responds to static contract environments such as offices, airports and hotel terraces, where furniture often remains rigid and immobile. It introduces a soft, controlled rocking movement that brings dynamism to the space without becoming invasive. The design is defined by a continuous tubular gesture that reads as a single line around the object, while the curved seat creates a more welcoming relationship with the body. The result is an expressive accessory with a light structure, matte finishes and a focused color palette, designed to become an inviting point of interaction in shared spaces.",
     "featured": true,
-    "gallery": [
-      "assets/images/dilin/01.png",
-      "assets/images/dilin/02.png",
-      "assets/images/dilin/03.png",
-      "assets/images/dilin/04.png",
-      "assets/images/dilin/05.png",
-      "assets/images/dilin/06.png",
-      "assets/images/dilin/07.png"
+    "groups": [
+      "main"
     ],
-    "galleryRows": [
-      ["assets/images/dilin/01.png"],
-      ["assets/images/dilin/02.png"],
-      ["assets/images/dilin/03.png"],
-      ["assets/images/dilin/04.png", "assets/images/dilin/05.png"],
-      ["assets/images/dilin/06.png", "assets/images/dilin/07.png"]
-    ],
-    "video": {
-      "src": "assets/videos/dilin/06.mp4",
-      "type": "video/mp4"
-    }
+    "subtitle": {
+      "es": "Sistema de alimentación infantil reutilizable",
+      "en": "Reusable children’s feeding system"
+    },
+    "shortDescription": {
+      "es": "Un sistema de tarros de vidrio que transforma el potito en un plato-bol infantil. Premio Accésits en Vidrala Master Glass 2026.",
+      "en": "A glass jar system that transforms a baby food container into a child’s bowl. Accésit award at Vidrala Master Glass 2026."
+    },
+    "award": {
+      "es": "Vidrala Master Glass 2026 · Premio Accésits",
+      "en": "Vidrala Master Glass 2026 · Accésit award"
+    },
+    "description": {
+      "es": [
+        "MiO es un sistema de alimentación infantil desarrollado para el concurso Vidrala Master Glass 2026, en la categoría de tarro. La propuesta obtuvo un Premio Accésits en Vidrala Master Glass 2026.",
+        "El conjunto reúne cuatro potitos de 250 g, un abrigo protector de silicona reutilizable, una tapa auxiliar sensorial y una cuchara de aprendizaje. En su primera vida, el tarro de vidrio conserva el alimento con un cierre peel-off de aluminio. Después, al retirar ese cierre, se integra en el abrigo de silicona y se convierte en un plato-bol.",
+        "La segunda vida del envase se plantea para niños y niñas a partir de 14 meses. La geometría baja y ancha, el agarre bimanual, la base estable y el radio interior facilitan el acceso al alimento y buscan acompañar la autonomía durante el aprendizaje, con supervisión adulta.",
+        "El proyecto combina vidrio, silicona alimentaria y aluminio. La transparencia permite ver el contenido; las asas y texturas aportan agarre; el logo en relieve mantiene la identidad del objeto después de retirar las etiquetas. Un sistema pensado para conservar, alimentar y seguir acompañando."
+      ],
+      "en": [
+        "MiO is a children’s feeding system developed for the jar category of Vidrala Master Glass 2026. The proposal received an Accésit award at Vidrala Master Glass 2026.",
+        "The set combines four 250 g baby food jars, a reusable protective silicone sleeve, an auxiliary sensory lid and a learning spoon. In its first life, the glass jar preserves food with an aluminium peel-off seal. Once that seal is removed, the jar fits into the silicone sleeve and becomes a small bowl.",
+        "The container’s second life is designed for children aged 14 months and older. Its low, wide geometry, two-handed grip, stable base and curved interior help children reach the food and support independent learning with adult supervision.",
+        "The project combines glass, food-grade silicone and aluminium. Transparency makes the contents visible; handles and textures provide grip; an embossed logo preserves the object’s identity after its labels are removed. A system designed to preserve, feed and continue accompanying the child."
+      ]
+    },
+    "order": 4
   },
   {
-    "slug": "tiles",
-    "title": "Tiles",
-    "subtitle": "Tile design for Harmony",
+    "slug": "boisbuchet",
+    "title": "Boisbuchet",
+    "category": "Others",
+    "year": "2026",
+    "featured": true,
+    "groups": [
+      "main"
+    ],
+    "subtitle": {
+      "es": "Bound to the Lake · Instalación y lámparas flotantes",
+      "en": "Bound to the Lake · Installation and floating lamps"
+    },
+    "shortDescription": {
+      "es": "Instalación colectiva en el lago de Boisbuchet y lámparas flotantes de hojas de maíz: una exploración del material, la luz y el agua.",
+      "en": "A collective installation on the lake at Boisbuchet and floating corn-husk lamps: an exploration of material, light and water."
+    },
+    "description": {
+      "es": [
+        "«Bound to the Lake» es una instalación efímera desarrollada colectivamente durante la residencia de diseño y summer workshop de Boisbuchet en 2026. Inspirada en las chinampas mexicanas, explora la relación entre paisaje, materiales y formas de habitar.",
+        "El lago se convirtió en una parte activa del proceso de diseño. Con recursos disponibles en el propio lugar y materiales naturales como el corcho y las hojas de maíz, construimos un sistema modular de estructuras flotantes: un pequeño jardín sobre el agua que integra la vegetación y el movimiento del entorno.",
+        "Las lámparas flotantes nacen de la experimentación con las hojas de maíz. Su translucidez natural permite difundir una luz cálida y delicada; al colocar las piezas en el lago, sus reflejos sobre el agua transforman la percepción del paisaje.",
+        "El trabajo en el taller nos permitió conocer la flexibilidad de esta fibra vegetal, sus límites y la manera en que la luz atraviesa sus fibras orgánicas. Cada lámpara recoge horas de pruebas, juego y aprendizaje compartido.",
+        "Crear junto a los compañeros y compañeras del máster fue una parte esencial de la experiencia. Un proyecto de experimentación y trabajo en equipo que nos llevó a repensar cómo un objeto puede relacionarse con el lugar que habita desde el respeto por el entorno."
+      ],
+      "en": [
+        "“Bound to the Lake” is an ephemeral installation developed collectively during the design residency and summer workshop at Boisbuchet in 2026. Inspired by Mexican chinampas, it explores the relationship between landscape, materials and ways of inhabiting a place.",
+        "The lake became an active part of the design process. Using on-site resources and natural materials such as cork and corn husks, we built a modular system of floating structures: a small garden on the water that incorporates the surrounding vegetation and movement.",
+        "The floating lamps grew out of experimentation with corn husks. Their natural translucency diffuses a warm, delicate glow; placing the pieces in the lake allows reflections on the water to transform the perception of the landscape.",
+        "Working in the workshop helped us understand this plant fibre’s flexibility, its limits and how light interacts with its organic fibres. Each lamp reflects hours of trials, play and shared learning.",
+        "Creating alongside friends from the master’s programme was an essential part of the experience. A project of experimentation and teamwork that made us rethink how an object can relate to the place it inhabits while respecting its surroundings."
+      ]
+    },
+    "order": 5
+  },
+  {
+    "slug": "harmony",
+    "title": "Aldap",
     "category": "Product Design",
     "year": "2025",
-    "cover": "assets/images/tiles/cover.png",
-    "shortDescription": "Ceramic tile proposals built around authorial design, conscious innovation and color as identity.",
-    "description": "Tile design for Harmony inspire. From the idea of touch, trace and material memory. The project starts from a primary gesture: a finger pressing into clay, translating the handmade mark into a contemporary ceramic language. Aztarna is based on the idea of a lasting trace, using relief and quiet rhythm to evoke something that remains on the surface. Aldap takes inspiration from the transition between slopes, creating a modular topographic rhythm that suggests movement frozen in ceramic. Together, the proposals explore color, relief, modularity and craft references to create surfaces with a clear visual identity.",
     "featured": true,
-    "gallery": [
-      "assets/images/tiles/01.png",
-      "assets/images/tiles/02.png",
-      "assets/images/tiles/03.png",
-      "assets/images/tiles/04.png",
-      "assets/images/tiles/05.png",
-      "assets/images/tiles/06.png",
-      "assets/images/tiles/07.png",
-      "assets/images/tiles/08.png",
-      "assets/images/tiles/09.png",
-      "assets/images/tiles/10.png",
-      "assets/images/tiles/11.png"
+    "subtitle": {
+      "en": "Tile design for Harmony",
+      "es": "Diseño de superficies cerámicas para Harmony"
+    },
+    "shortDescription": {
+      "es": "Diseño de superficies cerámicas para Harmony inspirado en el movimiento de una pendiente.",
+      "en": "Ceramic surface design for Harmony inspired by the movement of a slope."
+    },
+    "description": {
+      "es": [
+        "Aldap es una propuesta de superficie cerámica para Harmony inspirada en el movimiento de una pendiente. Su relieve crea un ritmo de subidas y bajadas, generando composiciones modulares que funcionan como pequeñas topografías sobre la pared."
+      ],
+      "en": [
+        "Aldap is a ceramic surface proposal for Harmony inspired by the movement of a slope. Its relief creates a rhythm of ascents and descents, generating modular compositions that behave like small topographies across the wall."
+      ]
+    },
+    "groups": [
+      "aldap"
     ],
-    "galleryRows": [
-      ["assets/images/tiles/01.png"],
-      ["assets/images/tiles/02.png"],
-      ["assets/images/tiles/03.png"],
-      ["assets/images/tiles/04.png"],
-      ["assets/images/tiles/05.png"],
-      ["assets/images/tiles/06.png"],
-      ["assets/images/tiles/07.png"],
-      ["assets/images/tiles/08.png"],
-      ["assets/images/tiles/09.png"],
-      ["assets/images/tiles/10.png"],
-      ["assets/images/tiles/11.png"]
-    ],
-    "imageSections": [
-      {
-        "label": "ALDAP",
-        "images": [
-          "assets/images/tiles/aldap-01.png",
-          "assets/images/tiles/aldap-02.png",
-          "assets/images/tiles/aldap-03.png",
-          "assets/images/tiles/aldap-04.png",
-          "assets/images/tiles/aldap-05.png",
-          "assets/images/tiles/aldap-06.png"
-        ],
-        "rows": [
-          ["assets/images/tiles/aldap-01.png"],
-          ["assets/images/tiles/aldap-02.png"],
-          ["assets/images/tiles/aldap-03.png"],
-          ["assets/images/tiles/aldap-04.png"],
-          ["assets/images/tiles/aldap-05.png"],
-          ["assets/images/tiles/aldap-06.png"]
-        ]
-      },
-      {
-        "label": "AZTARNA",
-        "images": [
-          "assets/images/tiles/aztarna-01.png",
-          "assets/images/tiles/aztarna-02.png",
-          "assets/images/tiles/aztarna-03.png",
-          "assets/images/tiles/aztarna-04.png",
-          "assets/images/tiles/aztarna-05.png"
-        ],
-        "rows": [
-          ["assets/images/tiles/aztarna-01.png"],
-          ["assets/images/tiles/aztarna-02.png"],
-          ["assets/images/tiles/aztarna-03.png"],
-          ["assets/images/tiles/aztarna-04.png"],
-          ["assets/images/tiles/aztarna-05.png"]
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "sweatshirt-design",
-    "title": "Sport sweatshirt",
-    "subtitle": "Mondragon University sport sweatshirt design",
-    "category": "Graphic Design",
-    "year": "2021-2024",
-    "cover": "assets/images/sweatshirt-design/cover.png",
-    "shortDescription": "Mondragon University sport sweatshirt design",
-    "description": "Mondragon University sport sweatshirt design",
-    "featured": false,
-    "gallery": [
-      "assets/images/sweatshirt-design/01.png",
-      "assets/images/sweatshirt-design/02.png",
-      "assets/images/sweatshirt-design/03.png",
-      "assets/images/sweatshirt-design/04.png",
-      "assets/images/sweatshirt-design/05.jpg",
-      "assets/images/sweatshirt-design/06.png",
-      "assets/images/sweatshirt-design/07.png"
-    ],
-    "galleryRows": [
-      ["assets/images/sweatshirt-design/01.png", "assets/images/sweatshirt-design/02.png", "assets/images/sweatshirt-design/03.png", "assets/images/sweatshirt-design/04.png"],
-      ["assets/images/sweatshirt-design/05.jpg"],
-      ["assets/images/sweatshirt-design/06.png"],
-      ["assets/images/sweatshirt-design/07.png"]
-    ]
-  },
-  {
-    "slug": "carhartt",
-    "title": "Carhartt",
-    "subtitle": "Coffee break? Make it Carhartt",
-    "category": "Packaging",
-    "year": "2024",
-    "cover": "assets/images/carhartt/cover.png",
-    "shortDescription": "A packaging and marketing strategy based on coffee can labels for Carhartt.",
-    "description": "Packaging and marketing strategy that connects the everyday coffee break with Carhartt's utilitarian brand world. The project imagines a set of coffee cans sold in Carhartt stores, each label representing a different flavor while maintaining a coherent identity system. It responds to a retail context where packaging must be recognizable, collectible and aligned with the brand's robust visual language. The result is a compact can label system supported by poster imagery and product applications.",
-    "featured": false,
-    "gallery": [
-      "assets/images/carhartt/01.png",
-      "assets/images/carhartt/02.png",
-      "assets/images/carhartt/03.png"
-    ],
-    "galleryRows": [
-      ["assets/images/carhartt/01.png"],
-      ["assets/images/carhartt/02.png"],
-      ["assets/images/carhartt/03.png"]
-    ]
-  },
-  {
-    "slug": "auka",
-    "title": "Auka",
-    "subtitle": "Bottle and thermos set for Ibili",
-    "category": "Packaging",
-    "year": "2024",
-    "cover": "assets/images/auka/cover.png",
-    "shortDescription": "A colorful bottle and thermos set for a children's audience, commissioned by Ibili.",
-    "description": "Auka, a bottle and thermos graphic system designed for a children's audience. The project responds to the need for a friendly, imaginative and visually attractive design for daily-use products. Its illustration represents marine life through vivid fish, algae and ocean currents, combining bright colors for the living elements with softer background tones. The design encourages curiosity and creates an emotional link with the sea. The result is a cohesive bottle and thermos set with a lively underwater identity.",
-    "featured": false,
-    "gallery": [
-      "assets/images/auka/01.png",
-      "assets/images/auka/02.png"
-    ],
-    "galleryRows": [
-      ["assets/images/auka/01.png"],
-      ["assets/images/auka/02.png"]
-    ]
-  },
-  {
-    "slug": "isabel",
-    "title": "Isabel",
-    "subtitle": "Packaging design for Isabel Ensalad\u00edssima",
-    "category": "Packaging",
-    "year": "2023",
-    "cover": "assets/images/isabel/cover.png",
-    "shortDescription": "A reusable food packaging proposal developed for the 15th National Packaging Awards.",
-    "description": "Isabel presents Ixa, a reusable packaging proposal for Isabel Ensalad\u00edssima developed for the 15th National Packaging Awards. The project responds to the challenge of creating attractive, innovative food packaging with a stronger second life. It proposes a cube-shaped aluminium container with a silicone lid, minimal recycled cardboard labelling and a small wooden fork. The visual language uses abstract shapes and bright colors to give the brand a younger and fresher image. The result is a stackable 220 g container that can be closed again, reused and remembered beyond the first consumption moment.",
-    "featured": false,
-    "gallery": [
-      "assets/images/isabel/01.png",
-      "assets/images/isabel/02.png",
-      "assets/images/isabel/03.png",
-      "assets/images/isabel/04.png",
-      "assets/images/isabel/05.png",
-      "assets/images/isabel/06.png",
-      "assets/images/isabel/07.png",
-      "assets/images/isabel/08.png",
-      "assets/images/isabel/09.jpg",
-      "assets/images/isabel/10.png",
-      "assets/images/isabel/11.jpg",
-      "assets/images/isabel/12.jpg",
-      "assets/images/isabel/13.png"
-    ],
-    "galleryRows": [
-      ["assets/images/isabel/01.png"],
-      ["assets/images/isabel/02.png"],
-      ["assets/images/isabel/03.png"],
-      ["assets/images/isabel/04.png"],
-      ["assets/images/isabel/05.png"],
-      ["assets/images/isabel/06.png"],
-      ["assets/images/isabel/07.png"],
-      ["assets/images/isabel/08.png"],
-      ["assets/images/isabel/09.jpg"],
-      ["assets/images/isabel/10.png"],
-      ["assets/images/isabel/11.jpg"],
-      ["assets/images/isabel/12.jpg"],
-      ["assets/images/isabel/13.png"]
-    ]
+    "order": 6
   },
   {
     "slug": "sandalum",
     "title": "Sandalum",
-    "subtitle": "Sandalwood oil packaging design",
     "category": "Packaging",
     "year": "2023",
-    "cover": "assets/images/sandalum/cover.png",
-    "shortDescription": "A packaging concept for sandalwood oil, built around Indian cultural references and symbolic storytelling.",
-    "description": "Sandalum is a packaging concept for sandalwood oil that uses color, motifs and symbols to communicate the product's cultural and sensory context. The project responds to the need for packaging that not only presents the oil aesthetically, but also suggests the spiritual, medicinal and historical importance associated with sandalwood. Its visual system creates a compact identity with narrative value. The result is a concise packaging proposal that feels distinctive, warm and connected to the origin of the product.",
-    "featured": false,
-    "gallery": [
-      "assets/images/sandalum/01.png"
+    "featured": true,
+    "subtitle": {
+      "en": "Packaging design",
+      "es": "Diseño de packaging"
+    },
+    "shortDescription": {
+      "en": "A packaging proposal for sandalwood oil inspired by Indian culture, symbolism and ritual.",
+      "es": "Una propuesta de packaging para aceite de sándalo inspirada en la cultura, la simbología y el ritual de la India."
+    },
+    "description": {
+      "en": [
+        "Sandalum is a packaging design proposal for sandalwood oil that seeks to immerse the consumer in the cultural and symbolic world of India. The design highlights the spiritual, medicinal and sensory value traditionally associated with sandalwood.",
+        "Through colours, motifs and symbolic references, the packaging creates a visual narrative that goes beyond aesthetics. It presents the product as an object connected to ritual, history and wellbeing, offering a meaningful experience from the first visual contact."
+      ],
+      "es": [
+        "Sandalum es una propuesta de packaging para aceite de sándalo que busca sumergir al consumidor en el universo cultural y simbólico de la India. El diseño pone en valor la importancia espiritual, medicinal y sensorial asociada tradicionalmente al sándalo.",
+        "A través de colores, motivos y referencias simbólicas, el packaging construye una narrativa visual que va más allá de la estética. Presenta el producto como un objeto conectado con el ritual, la historia y el bienestar, ofreciendo una experiencia significativa desde el primer contacto visual."
+      ]
+    },
+    "groups": [
+      "main"
     ],
-    "galleryRows": [
-      ["assets/images/sandalum/01.png"]
-    ]
+    "order": 7
+  },
+  {
+    "slug": "ixa",
+    "title": "Isabel",
+    "category": "Packaging",
+    "year": "2023",
+    "featured": true,
+    "subtitle": {
+      "en": "Packaging design for Isabel Ensaladíssima",
+      "es": "Diseño de packaging para Isabel Ensaladíssima"
+    },
+    "shortDescription": {
+      "en": "A reusable and colourful packaging proposal that gives Isabel Ensaladíssima a younger, fresher and more contemporary identity.",
+      "es": "Una propuesta de packaging reutilizable y colorida que aporta a Isabel Ensaladíssima una imagen más joven, fresca y contemporánea."
+    },
+    "description": {
+      "en": [
+        "This is a packaging proposal for Isabel Ensaladíssima, developed as part of the National Packaging Awards. The project reimagines the product through a vibrant, contemporary and reusable container designed to stand out on the shelf and connect with a younger audience.",
+        "The packaging is based on a compact cube-shaped aluminium container with a silicone lid. This solution improves the user experience by allowing the product to be closed again after opening, extending its use and turning the packaging into a reusable object.",
+        "The graphic proposal uses abstract shapes, bright colour combinations and a fresh visual language that breaks with the brand's previous image while maintaining recognisability. Its second-life function, stackability and use of recycled materials reinforce the project's sustainable value."
+      ],
+      "es": [
+        "La propuesta de packaging para Isabel Ensaladíssima fue desarrollada dentro de los Premios Nacionales de Packaging. El proyecto reinterpreta el producto mediante un envase vibrante, contemporáneo y reutilizable, pensado para destacar en el lineal y conectar con un público más joven.",
+        "El envase se basa en un contenedor compacto de aluminio con forma cúbica y tapa de silicona. Esta solución mejora la experiencia de uso, ya que permite volver a cerrar el producto después de abrirlo, prolongando su uso y convirtiendo el packaging en un objeto reutilizable.",
+        "La propuesta gráfica utiliza formas abstractas, combinaciones de colores vivos y un lenguaje visual fresco que rompe con la imagen anterior de la marca sin perder reconocimiento. Su segunda vida, la posibilidad de apilarlo y el uso de materiales reciclados refuerzan el valor sostenible del proyecto."
+      ]
+    },
+    "groups": [
+      "main"
+    ],
+    "order": 8
+  },
+  {
+    "slug": "sweatshirt-design",
+    "title": "Sport sweatshirt",
+    "category": "Graphic Design",
+    "year": "2021–2025",
+    "featured": true,
+    "subtitle": {
+      "es": "Diseño de sudaderas deportivas para Mondragon Unibertsitatea",
+      "en": "Sports sweatshirt design for Mondragon Unibertsitatea"
+    },
+    "shortDescription": {
+      "es": "Diseño de sudaderas deportivas para Mondragon Unibertsitatea",
+      "en": "Sports sweatshirt design for Mondragon Unibertsitatea"
+    },
+    "description": {
+      "es": [
+        "Diseño de sudaderas deportivas para Mondragon Unibertsitatea"
+      ],
+      "en": [
+        "Sports sweatshirt design for Mondragon Unibertsitatea"
+      ]
+    },
+    "groups": [
+      "main"
+    ],
+    "order": 9,
+    "displayTitle": {
+      "es": "Sudadera deportiva",
+      "en": "Sport sweatshirt"
+    }
+  },
+  {
+    "slug": "auka",
+    "title": "Auka",
+    "category": "Graphic Design",
+    "year": "2024",
+    "featured": true,
+    "subtitle": {
+      "en": "Graphic design for Ibili",
+      "es": "Diseño gráfico para Ibili"
+    },
+    "shortDescription": {
+      "en": "A marine-inspired illustration system for a children's bottle and thermos set.",
+      "es": "Un sistema de ilustración inspirado en el mundo marino para un conjunto infantil de botella y termo."
+    },
+    "description": {
+      "en": [
+        "Auka is a graphic design proposal for a bottle and thermos set commissioned by Ibili and designed for a children's audience. The project creates a small underwater universe where fish, algae and ocean currents coexist in a playful and imaginative way.",
+        "The illustration combines vivid colours for the living creatures with softer pastel tones for the background, caps and water movement. This contrast creates a balanced and attractive set that feels dynamic, friendly and suitable for children.",
+        "Auka invites young users to explore the sea through imagination, transforming an everyday object into a visual experience full of movement, colour and curiosity."
+      ],
+      "es": [
+        "Auka es una propuesta de diseño gráfico para un conjunto de botella y termo encargado por Ibili y dirigido a un público infantil. El proyecto crea un pequeño universo submarino donde peces, algas y corrientes conviven de forma lúdica e imaginativa.",
+        "La ilustración combina colores vivos para los seres marinos con tonos pastel más suaves para el fondo, los tapones y el movimiento del agua. Este contraste genera un conjunto equilibrado, atractivo, dinámico y adecuado para niños.",
+        "Auka invita a los usuarios más pequeños a explorar el mar desde la imaginación, transformando un objeto cotidiano en una experiencia visual llena de movimiento, color y curiosidad."
+      ]
+    },
+    "groups": [
+      "main"
+    ],
+    "order": 10
   }
 ]

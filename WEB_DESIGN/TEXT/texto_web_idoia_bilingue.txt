@@ -1,0 +1,463 @@
+TEXT CONTENT FOR IDOIA BAZTARRIKA WEBSITE
+Bilingual version: English + Spanish
+Use this file as a structured base for the AI agent to update the website.
+
+============================================================
+ENGLISH VERSION
+============================================================
+
+[SEO / PAGE TITLE]
+Idoia Baztarrika - Industrial Designer
+
+[MAIN MENU]
+Works
+About
+Contact
+
+[HERO / HOME]
+Small headline:
+Product design · Packaging · Graphic design
+
+Main title:
+BZT
+
+Main intro:
+I am an industrial designer, working across product development, visual communication, packaging and concept design. My work combines research, material sensitivity, aesthetics and attention to detail to create meaningful, functional and visually coherent design solutions.
+
+Button 1:
+View works
+
+Button 2:
+About me
+
+[SELECTED WORKS]
+Title:
+Selected works
+
+Intro text:
+A selection of projects developed across product design, furniture, lighting, packaging and surface design. Each project explores a different relationship between object, material, context and user experience.
+
+Suggested order:
+Dilin
+Dessau
+Zizi
+MiO
+Harmony
+Ixa
+Auka
+Sandalum
+Sport sweatshirt
+
+
+[ABOUT]
+Title:
+About me
+
+Text:
+I am Idoia Baztarrika, an industrial designer with a creative and detail-oriented approach to product development. My work is driven by the desire to create objects that are useful, expressive and meaningful, always balancing functionality, aesthetics, sustainability and user experience.
+
+My background in Industrial Design and Product Development Engineering has given me a technical foundation, while my current Master’s Degree in Creativity and Product Development allows me to keep exploring design from a more strategic, experimental and human perspective.
+
+I am especially interested in product design, furniture, packaging, rendering and 3D modelling. I see these tools not only as ways to represent ideas, but also as methods for thinking, testing and communicating design concepts with clarity.
+
+[DESIGN APPROACH]
+Title:
+Design approach
+
+Text:
+My design process begins with observation, research and the identification of opportunities. From there, I move through exploration, ideation and development, combining divergent and convergent thinking to transform initial concepts into coherent design proposals.
+
+I aim to create products that respond to real needs, are technically feasible and offer value both to users and to the context in which they are placed. Materiality, proportion, detail and visual language are key elements throughout my process.
+
+[CONTACT]
+Title:
+Contact
+
+Text:
+For collaborations, portfolio enquiries or project opportunities, feel free to get in touch.
+
+Email:
+baztarrikaidoia@gmail.com
+
+Location:
+San Sebastian - Pamplona, Spain
+
+Social:
+Instagram
+LinkedIn
+
+------------------------------------------------------------
+PROJECT TEXTS - ENGLISH
+------------------------------------------------------------
+
+[DILIN]
+Project type:
+Rocking chair for Viccarbe
+
+Short description:
+A contemporary rocking chair designed for contract spaces, introducing gentle movement into environments usually defined by static furniture.
+
+Project text:
+Dilin is a contemporary rocking chair designed for offices, airports, hotel terraces and contract spaces where furniture is often rigid, formal and static. The project introduces a soft and controlled rocking motion as a simple gesture that brings dynamism, comfort and a more active relationship between user and space.
+
+The design is built from a continuous tubular structure that draws the chair as a single flowing line. This gesture gives the piece a sense of lightness, balance and visual continuity, while also expressing the movement that defines it. Its organic and enveloping seat gently embraces the body, creating a comfortable and approachable object.
+
+Dilin is conceived as an iconic and distinctive piece for Viccarbe: a chair that not only fulfils a function, but also becomes a visual point of attraction within contemporary contract environments.
+
+Keywords:
+Movement · Contract spaces · Tubular structure · Comfort · Visual identity
+
+[DESSAU]
+Project type:
+Modular sofa proposal for Punt Mobles
+
+Short description:
+A modular sofa for indoor and outdoor spaces, inspired by Bauhaus principles, rational architecture and essential geometry.
+
+Project text:
+Dessau is a modular sofa proposal for Punt Mobles, designed for both home and contract environments. The project takes the Bauhaus philosophy as a starting point, translating its essential geometry, structural clarity and timeless rationality into a flexible seating system.
+
+The sofa is composed of soft, compact volumes that can be combined in different configurations. Its modular nature allows the piece to adapt to interiors, terraces and hospitality spaces, offering multiple layouts without losing formal coherence.
+
+The outdoor version features a visible curved tubular aluminium base, inspired by the lightness and honesty of bent metal structures. The indoor version replaces this element with a curved wooden base, bringing warmth and a more architectural presence to the object.
+
+Dessau seeks to be a rational, timeless and versatile sofa, aligned with the identity of Punt Mobles through balance, simplicity and material refinement.
+
+Keywords:
+Modularity · Bauhaus · Indoor/outdoor · Contract · Timeless design
+
+[ZIZI]
+Project type:
+3D printed lamp design
+
+Short description:
+A multi-position table lamp inspired by Pop Art, designed as a playful and sculptural lighting object.
+
+Project text:
+Zizi is a 3D printed table lamp inspired by the Pop Art movement. It is composed of four quarter-circle geometric blocks that create a strong graphic and sculptural presence. Its vivid colours and bold silhouette turn the lamp into a playful focal point within the space.
+
+The design includes two articulation points that allow the user to interact with the object. The upper light source can rotate to direct the light, while the neck of the lamp can also move, transforming the silhouette and generating different positions from a single object.
+
+Made in PETG and produced through 3D printing, Zizi combines strength, flexibility and durability, making it suitable for moving parts and press-fit assemblies. The electrical components are integrated into the body, while the visible cable becomes part of the product’s decorative and functional identity.
+
+Keywords:
+Lighting · 3D printing · Pop Art · Interaction · PETG
+
+[HARMONY]
+Project type:
+Tile design for Harmony
+
+Short description:
+A ceramic surface proposal based on touch, trace and material memory.
+
+Project text:
+Harmony is a ceramic surface proposal that explores the idea of trace: the mark left by the hand, the gesture and the passage of time. The project starts from a primary action, the finger pressing into clay, and translates that direct contact between body and material into a contemporary ceramic language.
+
+The proposal understands ceramics as both a functional surface and an emotional trace. Each piece suggests the presence of the maker and the continuity between craft, industry and contemporary interiors.
+
+The collection is developed through three complementary proposals:
+
+Aztarna explores the idea of the fingerprint or trace. It uses subtle reliefs and natural finishes to evoke handmade ceramics through a calm and tactile surface.
+
+Aldap is inspired by the movement of a slope. Its relief creates a rhythm of ascents and descents, generating modular compositions that behave like small topographies across the wall.
+
+Tipi is based on a system of four pieces that combine two colours. Its subtle chromatic grooves and versatile geometry allow infinite compositions, creating playful yet controlled ceramic surfaces.
+
+Keywords:
+Ceramics · Surface design · Trace · Relief · Colour identity
+
+[IXA]
+Project type:
+Packaging design for Isabel Ensaladíssima
+
+Short description:
+A reusable and colourful packaging proposal that gives Isabel Ensaladíssima a younger, fresher and more contemporary identity.
+
+Project text:
+Ixa is a packaging proposal for Isabel Ensaladíssima, developed as part of the National Packaging Awards. The project reimagines the product through a vibrant, contemporary and reusable container designed to stand out on the shelf and connect with a younger audience.
+
+The packaging is based on a compact cube-shaped aluminium container with a silicone lid. This solution improves the user experience by allowing the product to be closed again after opening, extending its use and turning the packaging into a reusable object.
+
+The graphic proposal uses abstract shapes, bright colour combinations and a fresh visual language that breaks with the brand’s previous image while maintaining recognisability. Its second-life function, stackability and use of recycled materials reinforce the project’s sustainable value.
+
+Keywords:
+Packaging · Reuse · Isabel · Colour · Sustainability
+
+[AUKA]
+Project type:
+Graphic design for Ibili
+
+Short description:
+A marine-inspired illustration system for a children’s bottle and thermos set.
+
+Project text:
+Auka is a graphic design proposal for a bottle and thermos set commissioned by Ibili and designed for a children’s audience. The project creates a small underwater universe where fish, algae and ocean currents coexist in a playful and imaginative way.
+
+The illustration combines vivid colours for the living creatures with softer pastel tones for the background, caps and water movement. This contrast creates a balanced and attractive set that feels dynamic, friendly and suitable for children.
+
+Auka invites young users to explore the sea through imagination, transforming an everyday object into a visual experience full of movement, colour and curiosity.
+
+Keywords:
+Graphic design · Children · Marine world · Colour · Illustration
+
+
+[SANDALUM]
+Project type:
+Packaging design
+
+Short description:
+A packaging proposal for sandalwood oil inspired by Indian culture, symbolism and ritual.
+
+Project text:
+Sandalum is a packaging design proposal for sandalwood oil that seeks to immerse the consumer in the cultural and symbolic world of India. The design highlights the spiritual, medicinal and sensory value traditionally associated with sandalwood.
+
+Through colours, motifs and symbolic references, the packaging creates a visual narrative that goes beyond aesthetics. It presents the product as an object connected to ritual, history and wellbeing, offering a meaningful experience from the first visual contact.
+
+Keywords:
+Packaging · Sandalwood oil · India · Symbolism · Sensory design
+
+[SPORT SWEATSHIRT]
+Project type:
+Mondragon University sport sweatshirt design
+
+Short description:
+Winning designs for Mondragon University’s sport sweatshirt design competition.
+
+Project text:
+Sport sweatshirt brings together the winning proposals developed for Mondragon University’s sport sweatshirt design competition. The designs explore university identity through graphic composition, colour and a sporty visual language.
+
+The project combines functionality, recognisability and a strong sense of belonging, transforming the sweatshirt into a wearable expression of the university community.
+
+Keywords:
+Graphic design · Textile design · University identity · Sport · Community
+
+
+============================================================
+SPANISH VERSION
+============================================================
+
+[SEO / TÍTULO DE PÁGINA]
+Idoia Baztarrika - Diseñadora industrial
+
+[MENÚ PRINCIPAL]
+Trabajos
+Sobre mí
+Contacto
+
+[HERO / INICIO]
+Titular pequeño:
+Diseño de producto · Packaging · Diseño gráfico
+
+Título principal:
+BZT
+
+Texto principal:
+Soy ingeniera de diseño industrial. Trabajo en desarrollo de producto, comunicación visual, packaging y diseño conceptual, combinando investigación, sensibilidad material, estética y atención al detalle para crear soluciones significativas, funcionales y visualmente coherentes.
+
+Botón 1:
+Ver proyectos
+
+Botón 2:
+Sobre mí
+
+[PROYECTOS SELECCIONADOS]
+Título:
+Proyectos seleccionados
+
+Texto introductorio:
+Una selección de proyectos desarrollados en diseño de producto, mobiliario, iluminación, packaging y diseño de superficies. Cada proyecto explora una relación diferente entre objeto, material, contexto y experiencia de usuario.
+
+Orden sugerido:
+Dilin
+Dessau
+Zizi
+MiO
+Harmony
+Ixa
+Auka
+Sandalum
+Sport sweatshirt
+
+
+[SOBRE MÍ]
+Título:
+Sobre mí
+
+Texto:
+Soy Idoia Baztarrika, diseñadora industrial con una mirada creativa y detallista aplicada al desarrollo de producto. Mi trabajo nace del deseo de crear objetos útiles, expresivos y con significado, buscando siempre el equilibrio entre funcionalidad, estética, sostenibilidad y experiencia de usuario.
+
+Mi formación en Ingeniería en Diseño Industrial y Desarrollo de Producto me ha dado una base técnica sólida, mientras que el Máster en Creatividad y Desarrollo de Producto me permite seguir explorando el diseño desde una perspectiva más estratégica, experimental y humana.
+
+Me interesan especialmente el diseño de producto, el mobiliario, el packaging, el diseño gráfico, el rendering y el modelado 3D. Entiendo estas herramientas no solo como formas de representar ideas, sino también como métodos para pensar, probar y comunicar conceptos de diseño con claridad.
+
+[ENFOQUE DE DISEÑO]
+Título:
+Enfoque de diseño
+
+Texto:
+Mi proceso de diseño comienza con la observación, la investigación y la identificación de oportunidades. A partir de ahí, avanzo mediante fases de exploración, ideación y desarrollo, combinando pensamiento divergente y convergente para transformar ideas iniciales en propuestas de diseño coherentes.
+
+Busco crear productos que respondan a necesidades reales, que sean técnicamente viables y que aporten valor tanto a las personas como al contexto en el que se ubican. La materialidad, la proporción, el detalle y el lenguaje visual son elementos clave durante todo el proceso.
+
+[CONTACTO]
+Título:
+Contacto
+
+Texto:
+Para colaboraciones, consultas sobre el portfolio u oportunidades de proyecto, no dudes en ponerte en contacto conmigo.
+
+Email:
+baztarrikaidoia@gmail.com
+
+Ubicación:
+San Sebastian, España
+
+Redes:
+Instagram
+LinkedIn
+
+------------------------------------------------------------
+TEXTOS DE PROYECTOS - CASTELLANO
+------------------------------------------------------------
+
+[DILIN]
+Tipo de proyecto:
+Balancín para Viccarbe
+
+Descripción breve:
+Un balancín contemporáneo para espacios contract que introduce un movimiento suave en entornos habitualmente definidos por mobiliario estático.
+
+Texto del proyecto:
+Dilin es un balancín contemporáneo diseñado para oficinas, aeropuertos, terrazas de hotel y espacios contract donde el mobiliario suele ser rígido, formal y estático. El proyecto introduce un balanceo suave y controlado como un gesto sencillo que aporta dinamismo, confort y una relación más activa entre usuario y espacio.
+
+El diseño se construye a partir de una estructura tubular continua que dibuja la silla como una única línea fluida. Este gesto aporta ligereza, equilibrio y continuidad visual, al mismo tiempo que expresa el propio movimiento que define la pieza. Su asiento orgánico y envolvente abraza suavemente el cuerpo, creando un objeto cómodo y cercano.
+
+Dilin se concibe como una pieza icónica y diferenciadora para Viccarbe: una silla que no solo cumple una función, sino que también se convierte en un punto de atracción visual dentro de entornos contract contemporáneos.
+
+Palabras clave:
+Movimiento · Espacios contract · Estructura tubular · Confort · Identidad visual
+
+[DESSAU]
+Tipo de proyecto:
+Propuesta de sofá modular para Punt Mobles
+
+Descripción breve:
+Un sofá modular para espacios interiores y exteriores, inspirado en los principios de la Bauhaus, la arquitectura racional y la geometría esencial.
+
+Texto del proyecto:
+Dessau es una propuesta de sofá modular para Punt Mobles, diseñada para entornos de hogar y contract. El proyecto toma como punto de partida la filosofía Bauhaus, trasladando su geometría esencial, claridad estructural y racionalidad atemporal a un sistema de asiento flexible.
+
+El sofá se compone de volúmenes suaves y compactos que pueden combinarse en distintas configuraciones. Su carácter modular permite adaptar la pieza a interiores, terrazas y espacios de hospitality, ofreciendo múltiples composiciones sin perder coherencia formal.
+
+La versión outdoor incorpora una base tubular de aluminio curvado visible, inspirada en la ligereza y honestidad de las estructuras metálicas curvadas. La versión indoor sustituye este elemento por una base de madera curvada, aportando calidez y una presencia más arquitectónica al objeto.
+
+Dessau busca ser un sofá racional, atemporal y versátil, alineado con la identidad de Punt Mobles a través del equilibrio, la sencillez y el cuidado material.
+
+Palabras clave:
+Modularidad · Bauhaus · Interior/exterior · Contract · Diseño atemporal
+
+[ZIZI]
+Tipo de proyecto:
+Diseño de lámpara impresa en 3D
+
+Descripción breve:
+Una lámpara de mesa multiposicional inspirada en el Pop Art, concebida como un objeto lumínico lúdico y escultórico.
+
+Texto del proyecto:
+Zizi es una lámpara de mesa impresa en 3D e inspirada en el movimiento Pop Art. Está compuesta por cuatro bloques geométricos en forma de cuarto de círculo que generan una presencia gráfica y escultórica muy marcada. Sus colores vivos y su silueta rotunda convierten la lámpara en un punto focal lúdico dentro del espacio.
+
+El diseño incorpora dos puntos de articulación que permiten al usuario interactuar con el objeto. La fuente de luz superior puede rotar para dirigir la iluminación, mientras que el cuello de la lámpara también puede moverse, transformando la silueta y generando distintas posiciones a partir de una única pieza.
+
+Fabricada en PETG mediante impresión 3D, Zizi combina resistencia, flexibilidad y durabilidad, cualidades adecuadas para piezas móviles y ensamblajes a presión. Los componentes eléctricos se integran en el cuerpo de la lámpara, mientras que el cable visible forma parte de su identidad funcional y decorativa.
+
+Palabras clave:
+Iluminación · Impresión 3D · Pop Art · Interacción · PETG
+
+[HARMONY]
+Tipo de proyecto:
+Tile design for Harmony
+
+Descripción breve:
+Una propuesta de superficie cerámica basada en el tacto, la huella y la memoria material.
+
+Texto del proyecto:
+Harmony es una propuesta de superficie cerámica que explora la idea de huella: la marca que deja la mano, el gesto y el paso del tiempo. El proyecto parte de una acción primaria, el dedo presionando la arcilla, y traslada ese contacto directo entre cuerpo y material a un lenguaje cerámico contemporáneo.
+
+La propuesta entiende la cerámica como una superficie funcional, pero también como una huella emocional. Cada pieza sugiere la presencia de quien crea y la continuidad entre artesanía, industria e interiorismo contemporáneo.
+
+La colección se desarrolla a través de tres propuestas complementarias:
+
+Aztarna explora la idea de la huella. Utiliza relieves sutiles y acabados naturales para evocar la cerámica hecha a mano a través de una superficie calmada y táctil.
+
+Aldap se inspira en el movimiento de una pendiente. Su relieve crea un ritmo de subidas y bajadas, generando composiciones modulares que funcionan como pequeñas topografías sobre la pared.
+
+Tipi parte de un sistema de cuatro piezas que combinan dos colores. Sus hendiduras cromáticas sutiles y su geometría versátil permiten crear composiciones infinitas, dando lugar a superficies cerámicas lúdicas pero controladas.
+
+Palabras clave:
+Cerámica · Diseño de superficies · Huella · Relieve · Identidad cromática
+
+[IXA]
+Tipo de proyecto:
+Packaging design for Isabel Ensaladíssima
+
+Descripción breve:
+Una propuesta de packaging reutilizable y colorida que aporta a Isabel Ensaladíssima una imagen más joven, fresca y contemporánea.
+
+Texto del proyecto:
+Ixa es una propuesta de packaging para Isabel Ensaladíssima, desarrollada dentro de los Premios Nacionales de Packaging. El proyecto reinterpreta el producto mediante un envase vibrante, contemporáneo y reutilizable, pensado para destacar en el lineal y conectar con un público más joven.
+
+El envase se basa en un contenedor compacto de aluminio con forma cúbica y tapa de silicona. Esta solución mejora la experiencia de uso, ya que permite volver a cerrar el producto después de abrirlo, prolongando su uso y convirtiendo el packaging en un objeto reutilizable.
+
+La propuesta gráfica utiliza formas abstractas, combinaciones de colores vivos y un lenguaje visual fresco que rompe con la imagen anterior de la marca sin perder reconocimiento. Su segunda vida, la posibilidad de apilarlo y el uso de materiales reciclados refuerzan el valor sostenible del proyecto.
+
+Palabras clave:
+Packaging · Reutilización · Isabel · Color · Sostenibilidad
+
+[AUKA]
+Tipo de proyecto:
+Diseño gráfico para Ibili
+
+Descripción breve:
+Un sistema de ilustración inspirado en el mundo marino para un conjunto infantil de botella y termo.
+
+Texto del proyecto:
+Auka es una propuesta de diseño gráfico para un conjunto de botella y termo encargado por Ibili y dirigido a un público infantil. El proyecto crea un pequeño universo submarino donde peces, algas y corrientes conviven de forma lúdica e imaginativa.
+
+La ilustración combina colores vivos para los seres marinos con tonos pastel más suaves para el fondo, los tapones y el movimiento del agua. Este contraste genera un conjunto equilibrado, atractivo, dinámico y adecuado para niños.
+
+Auka invita a los usuarios más pequeños a explorar el mar desde la imaginación, transformando un objeto cotidiano en una experiencia visual llena de movimiento, color y curiosidad.
+
+Palabras clave:
+Diseño gráfico · Infancia · Mundo marino · Color · Ilustración
+
+
+[SANDALUM]
+Tipo de proyecto:
+Diseño de packaging
+
+Descripción breve:
+Una propuesta de packaging para aceite de sándalo inspirada en la cultura, la simbología y el ritual de la India.
+
+Texto del proyecto:
+Sandalum es una propuesta de packaging para aceite de sándalo que busca sumergir al consumidor en el universo cultural y simbólico de la India. El diseño pone en valor la importancia espiritual, medicinal y sensorial asociada tradicionalmente al sándalo.
+
+A través de colores, motivos y referencias simbólicas, el packaging construye una narrativa visual que va más allá de la estética. Presenta el producto como un objeto conectado con el ritual, la historia y el bienestar, ofreciendo una experiencia significativa desde el primer contacto visual.
+
+Palabras clave:
+Packaging · Aceite de sándalo · India · Simbología · Diseño sensorial
+
+[SPORT SWEATSHIRT]
+Tipo de proyecto:
+Mondragon University sport sweatshirt design
+
+Descripción breve:
+Diseños ganadores para el concurso de sudadera deportiva de Mondragon University.
+
+Texto del proyecto:
+Sport sweatshirt reúne las propuestas ganadoras desarrolladas para el concurso de diseño de sudadera deportiva de Mondragon University. Los diseños exploran la identidad universitaria a través de la composición gráfica, el color y un lenguaje visual deportivo.
+
+El proyecto combina funcionalidad, reconocimiento y sentido de pertenencia, transformando la sudadera en una expresión wearable de la comunidad universitaria.
+
+Palabras clave:
+Diseño gráfico · Diseño textil · Identidad universitaria · Deporte · Comunidad
+
